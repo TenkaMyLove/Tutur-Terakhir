@@ -12,7 +12,7 @@ extends Control
 
 
 func _ready() -> void:
-	_bg.texture = PixelArt.dusk_sky(PixelArt.SKY_SIZE, 0.15)
+	_bg.texture = PixelArt.menu_bg()
 	_bg.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	_title.text = str(GameData.config.get("game", {}).get("title", "Tutur Terakhir"))
 	_subtitle.text = "Rekam tutur terakhir sebelum senja selesai"
@@ -30,11 +30,11 @@ func _refresh_modes() -> void:
 	_akamsi_lock.visible = not unlocked
 	_akamsi_lock.text = "Terkunci — tamatkan Mode Pendatang dulu"
 	var normal := GameData.get_mode("normal")
-	var akamsi := GameData.get_mode("akamsi")
+	var penutur := GameData.get_mode("penutur")
 	_btn_pendatang.text = "Mode %s" % str(normal.get("label", "Pendatang"))
-	_btn_akamsi.text = "Mode %s" % str(akamsi.get("label", "Akamsi"))
+	_btn_akamsi.text = "Mode %s" % str(penutur.get("label", "Penutur"))
 	$Root/Modes/PendatangHint.text = str(normal.get("subtitle", ""))
-	$Root/Modes/AkamsiHint.text = str(akamsi.get("subtitle", ""))
+	$Root/Modes/AkamsiHint.text = str(penutur.get("subtitle", ""))
 
 
 func _on_pendatang() -> void:
@@ -47,7 +47,7 @@ func _on_akamsi() -> void:
 	if not SaveManager.is_akamsi_unlocked():
 		return
 	AudioManager.play_sfx("sfx_click")
-	GameState.start_session(GameState.MODE_AKAMSI)
+	GameState.start_session(GameState.MODE_PENUTUR)
 	get_tree().change_scene_to_file("res://scenes/approach/ApproachScene.tscn")
 
 

@@ -1,16 +1,8 @@
-; Engine configuration file.
-; It's best edited using the editor UI and not directly,
-; since the parameters that go here are not all obvious.
-;
-; Format:
-;   [section] ; section goes between []
-;   param=value ; assign values to parameters
-
 config_version=5
 
 [application]
 
-config/name="Melestarikan: Tutur Terakhir"
+config/name="Tutur Terakhir"
 config/description="Puzzle kata naratif: rekam bahasa Banjar dari penutur terakhir sebelum ceritanya berakhir."
 config/version="0.1.0"
 run/main_scene="res://scenes/title/TitleScreen.tscn"

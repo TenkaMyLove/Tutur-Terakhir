@@ -3,6 +3,10 @@ extends Control
 const TYPEWRITER_CPS := 42.0
 
 @onready var _bg: TextureRect = $Background
+@onready var _sky_senja: TextureRect = $Background/SkySenja
+@onready var _sky_malam: TextureRect = $Background/SkyMalam
+@onready var _teras_base: TextureRect = $Background/TerasBase
+@onready var _lights_overlay: TextureRect = $Background/LightsOverlay
 @onready var _nenek: TextureRect = $Stage/Nenek
 @onready var _icons_row: HBoxContainer = $Stage/Icons
 @onready var _fg_tint: ColorRect = $ForegroundTint
@@ -40,9 +44,18 @@ func _ready() -> void:
 	if not GameState.session_active:
 		GameState.start_session(GameState.MODE_PENDATANG)
 	_bg.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+	_bg.texture = PixelArt.bg_sky("sore")
+	_sky_senja.texture = PixelArt.bg_sky("senja")
+	_sky_malam.texture = PixelArt.bg_sky("malam")
+	_teras_base.texture = PixelArt.bg_teras_base()
+	_lights_overlay.texture = PixelArt.bg_lights_overlay()
 	_nenek.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
-	_speaker.text = "Nenek Wati"
-	_mode_badge.text = "Mode Akamsi" if GameState.is_akamsi() else "Mode Pendatang"
+	var penutur := GameState.is_penutur()
+	_speaker.text = "Nini Wati" if penutur else "Nenek Wati"
+	_mode_badge.text = "Mode Penutur" if penutur else "Mode Pendatang"
+	if penutur:
+		_btn_book.text = "Buku Kata"
+		_btn_end.text = "Tuntungakan"
 	_apply_panel_style($Dialog)
 	_build_icons()
 	_on_highlights([])
@@ -144,10 +157,8 @@ func _show_current_line() -> void:
 		GameState.in_reaction = true
 		return
 	if GameState.story_complete and GameState.tutorial_index < 0:
-		_present_text(
-			"Cerita Nenek sudah sampai ujung, Nak. Masih ada waktu untuk menebak kata di buku… atau akhiri sesi dari tombol di atas.",
-			false
-		)
+		var end_msg := "Kisah Nini sudah sampai ka hujung, Cu. Masih ada waktu gasan manabak kata di buku… atawa tuntungakan sasi matan tumbul di atas." if GameState.is_penutur() else "Cerita Nenek sudah sampai ujung, Nak. Masih ada waktu untuk menebak kata di buku… atau akhiri sesi dari tombol di atas."
+		_present_text(end_msg, false)
 		_btn_end.visible = true
 		GameState.set_nenek_state("tired")
 		return
@@ -174,7 +185,7 @@ func _present_text(raw: String, parse_tags: bool) -> void:
 	_typing = true
 	_type_accum = 0.0
 	_awaiting_advance = false
-	_dialog_hint.text = "Klik / Spasi untuk percepat"
+	_dialog_hint.text = "Klik / Spasi gasan malakas" if GameState.is_penutur() else "Klik / Spasi untuk percepat"
 	var scale := SaveManager.text_scale()
 	_dialog_text.add_theme_font_size_override("normal_font_size", int(22 * scale))
 
@@ -183,7 +194,7 @@ func _finish_typing() -> void:
 	_typing = false
 	_dialog_text.visible_characters = -1
 	_awaiting_advance = true
-	_dialog_hint.text = "Klik / Spasi untuk lanjut"
+	_dialog_hint.text = "Klik / Spasi gasan tarus" if GameState.is_penutur() else "Klik / Spasi untuk lanjut"
 
 
 func _on_advance_pressed() -> void:
@@ -244,7 +255,10 @@ func _on_question(question_id: String) -> void:
 	var answer := GameState.ask_question(question_id)
 	if answer.is_empty():
 		return
-	GameState.set_nenek_state("talk")
+	if question_id == "q_show" and PixelArt.WORD_ACT_MAP.has(GameState.active_word_id):
+		GameState.set_nenek_state("act")
+	else:
+		GameState.set_nenek_state("talk")
 	_reaction_queue = answer
 	# Interrupt current wait and show answer
 	GameState.in_reaction = false
@@ -281,7 +295,7 @@ func _on_vocab_closed() -> void:
 func _on_energy(value: float) -> void:
 	_energy_bar.max_value = float(GameData.config.get("energy", {}).get("max", 100))
 	_energy_bar.value = value
-	_energy_label.text = "Energi %d" % int(ceil(value))
+	_energy_label.text = ("Tanaga %d" if GameState.is_penutur() else "Energi %d") % int(ceil(value))
 	var low := float(GameData.config.get("energy", {}).get("lowThreshold", 25))
 	if value <= low:
 		_energy_bar.modulate = Color(1.0, 0.45 + 0.2 * sin(Time.get_ticks_msec() * 0.01), 0.35)
@@ -299,9 +313,9 @@ func _on_energy(value: float) -> void:
 
 
 func _on_trust(value: int, tier: String) -> void:
-	_trust_label.text = "Kepercayaan: %s (%d)" % [tier, value]
+	_trust_label.text = ("Kaparcayaan: %s (%d)" if GameState.is_penutur() else "Kepercayaan: %s (%d)") % [tier, value]
 	match tier:
-		"Percaya":
+		"Percaya", "Parcaya":
 			_trust_label.add_theme_color_override("font_color", Color("9adf8a"))
 		"Ragu":
 			_trust_label.add_theme_color_override("font_color", Color("e0c060"))
@@ -321,14 +335,14 @@ func _on_words() -> void:
 
 func _on_questions(remaining: int) -> void:
 	var max_q: int = int(GameData.config.get("game", {}).get("questionsPerSession", 6))
-	_quota.text = "Pertanyaan %d/%d" % [remaining, max_q]
+	_quota.text = ("Patakunan %d/%d" if GameState.is_penutur() else "Pertanyaan %d/%d") % [remaining, max_q]
 	for btn in _questions.get_children():
 		if btn is Button:
 			btn.disabled = remaining <= 0 or not GameState.session_active
 
 
 func _on_nenek_state(state: String) -> void:
-	_nenek.texture = PixelArt.nenek_frame(state, _nenek_frame)
+	_nenek.texture = PixelArt.nenek_frame(state, _nenek_frame, GameState.active_word_id)
 
 
 func _on_highlights(icon_ids: Array) -> void:
@@ -336,15 +350,15 @@ func _on_highlights(icon_ids: Array) -> void:
 		var btn: TextureButton = _icon_buttons[wid]
 		var hl: bool = wid in icon_ids
 		btn.texture_normal = PixelArt.icon_for_word(wid, hl)
-		btn.modulate = Color(1.3, 1.2, 0.9) if hl else Color(0.75, 0.7, 0.65, 0.85)
+		btn.modulate = Color.WHITE if hl else Color(0.82, 0.78, 0.75, 0.88)
 
 
 func _animate_nenek(delta: float) -> void:
 	_nenek_timer += delta
-	if _nenek_timer >= 0.35:
+	if _nenek_timer >= 0.28:
 		_nenek_timer = 0.0
 		_nenek_frame = (_nenek_frame + 1) % 8
-		_nenek.texture = PixelArt.nenek_frame(GameState.nenek_state, _nenek_frame)
+		_nenek.texture = PixelArt.nenek_frame(GameState.nenek_state, _nenek_frame, GameState.active_word_id)
 
 
 func _refresh_sky(force: bool) -> void:
@@ -357,9 +371,12 @@ func _refresh_sky(force: bool) -> void:
 	var max_e := float(GameData.config.get("energy", {}).get("max", 100))
 	var t := 1.0 - clampf(GameState.energy / max_e, 0.0, 1.0)
 	t = pow(t, 0.85)
-	_bg.texture = PixelArt.dusk_sky(PixelArt.SKY_SIZE, t)
+	_sky_senja.modulate.a = clampf(t * 2.0, 0.0, 1.0)
+	_sky_malam.modulate.a = clampf((t - 0.45) / 0.55, 0.0, 1.0)
+	_teras_base.modulate = Color.WHITE.lerp(Color(0.62, 0.58, 0.72, 1.0), t)
+	_lights_overlay.modulate.a = clampf(t * 1.4, 0.0, 1.0)
 	if _fg_tint:
-		_fg_tint.color = Color(0.25, 0.1, 0.35, t * 0.22)
+		_fg_tint.color = Color(0.25, 0.1, 0.35, t * 0.16)
 
 
 func _on_session_ended(_ending_id: String) -> void:

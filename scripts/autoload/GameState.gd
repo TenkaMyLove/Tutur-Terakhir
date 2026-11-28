@@ -16,7 +16,8 @@ signal highlight_icons_changed(icon_ids: Array)
 enum WordStatus { UNDISCOVERED, BELUM, BENAR, TERLEWAT }
 
 const MODE_PENDATANG := "pendatang"
-const MODE_AKAMSI := "akamsi"
+const MODE_PENUTUR := "penutur"
+const MODE_AKAMSI := "penutur"
 
 var mode_id: String = MODE_PENDATANG
 var energy: float = 100.0
@@ -40,7 +41,7 @@ var in_reaction: bool = false
 
 
 func start_session(p_mode: String) -> void:
-	mode_id = MODE_AKAMSI if p_mode == MODE_AKAMSI or p_mode == "akamsi" else MODE_PENDATANG
+	mode_id = MODE_PENUTUR if p_mode in [MODE_PENUTUR, "penutur", "akamsi"] else MODE_PENDATANG
 	var e: Dictionary = GameData.config.get("energy", {})
 	var t: Dictionary = GameData.config.get("trust", {})
 	var g: Dictionary = GameData.config.get("game", {})
@@ -72,8 +73,12 @@ func start_session(p_mode: String) -> void:
 	nenek_state_changed.emit(nenek_state)
 
 
+func is_penutur() -> bool:
+	return mode_id in [MODE_PENUTUR, "akamsi"]
+
+
 func is_akamsi() -> bool:
-	return mode_id == MODE_AKAMSI
+	return is_penutur()
 
 
 func get_trust_tier() -> String:
@@ -81,7 +86,7 @@ func get_trust_tier() -> String:
 	var high: int = int(t.get("highThreshold", 60))
 	var mid: int = int(t.get("midThreshold", 30))
 	if trust >= high:
-		return "Percaya"
+		return "Parcaya" if is_penutur() else "Percaya"
 	if trust >= mid:
 		return "Ragu"
 	return "Waspada"
@@ -121,6 +126,16 @@ func all_discovered_resolved() -> bool:
 
 
 func status_label(word_id: String) -> String:
+	if is_penutur():
+		match int(vocab.get(word_id, {}).get("status", WordStatus.UNDISCOVERED)):
+			WordStatus.BELUM:
+				return "balum ditabak"
+			WordStatus.BENAR:
+				return "takunci bujur"
+			WordStatus.TERLEWAT:
+				return "taliwat"
+			_:
+				return "balum ditamui"
 	match int(vocab.get(word_id, {}).get("status", WordStatus.UNDISCOVERED)):
 		WordStatus.BELUM:
 			return "belum ditebak"
@@ -199,7 +214,7 @@ func ask_question(question_id: String) -> String:
 	if not session_active or questions_left <= 0:
 		return ""
 	if active_word_id.is_empty():
-		return "Pilih dulu kata yang digarisbawahi, Nak, baru Nenek bisa jawab."
+		return "Pilih dahulu kata nang bagaris bawah, Cu, hanyar Nini kawa manjawab." if is_penutur() else "Pilih dulu kata yang digarisbawahi, Nak, baru Nenek bisa jawab."
 	var e: Dictionary = GameData.config.get("energy", {})
 	var t: Dictionary = GameData.config.get("trust", {})
 	var cost: float = float(e.get("onQuestionNormal", -4.0))
@@ -210,7 +225,7 @@ func ask_question(question_id: String) -> String:
 	_apply_energy(cost)
 	_apply_trust(int(t.get("onQuestion", 0)))
 	AudioManager.play_sfx("sfx_click")
-	return GameData.get_question_answer(active_word_id, question_id, is_akamsi())
+	return GameData.get_question_answer(active_word_id, question_id, is_penutur())
 
 
 func submit_guess(word_id: String, choice: String) -> String:
@@ -235,7 +250,7 @@ func submit_guess(word_id: String, choice: String) -> String:
 		AudioManager.play_sfx("sfx_correct")
 		words_changed.emit()
 		guess_resolved.emit(word_id, "correct")
-		var line := GameData.pick_reaction("correct")
+		var line := GameData.pick_reaction("correct", is_penutur())
 		_maybe_auto_end()
 		return line
 	# Wrong
@@ -248,13 +263,13 @@ func submit_guess(word_id: String, choice: String) -> String:
 		set_nenek_state("tired")
 		words_changed.emit()
 		guess_resolved.emit(word_id, "wrong_missed")
-		var tmpl := GameData.pick_reaction("wrong_missed")
+		var tmpl := GameData.pick_reaction("wrong_missed", is_penutur())
 		_maybe_auto_end()
 		return TextParser.format_template(tmpl, {"meaning": meaning, "form": form})
 	set_nenek_state("correct")
 	words_changed.emit()
 	guess_resolved.emit(word_id, "wrong_first")
-	return GameData.pick_reaction("wrong_first")
+	return GameData.pick_reaction("wrong_first", is_penutur())
 
 
 func get_choices(word_id: String) -> PackedStringArray:
@@ -399,4 +414,4 @@ func _apply_line_context() -> void:
 
 
 func get_low_energy_line() -> String:
-	return GameData.pick_reaction("low_energy")
+	return GameData.pick_reaction("low_energy", is_penutur())

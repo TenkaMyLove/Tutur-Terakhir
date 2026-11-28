@@ -21,5 +21,28 @@
     "*Uhuk...* Sebentar ya, Nak. Nenek tarik napas dulu, hari makin gelap.",
     "*Uhuk...* Mata Nenek mulai berat. Pelan-pelan ya, Nak...",
     "Tenaga Nenek tinggal sedikit, Nak. Cepat catat kata yang sudah kamu tahu..."
+  ],
+  "correct_penutur": [
+    "Nah, bujur banar! Ikam mandangarakan baik banar, Cu.",
+    "Iya, cucuk banar ngitu! Catat baik-baik di buku ikam sabalum Nini kada ingat lagi.",
+    "Himung hati Nini, sabuting lagi kata bahari kita tasalamatakan.",
+    "Bujur, Cu. Kaitu pang urang-urang tuha kita dahulu manyambatnya.",
+    "Harat ikam, Cu. Nini jadi baasamangat bakisah lagi."
+  ],
+  "wrong_first_penutur": [
+    "Parak haja sudah, Cu. Cuba ingati kisah Nini wan itihi gawi tangan Nini.",
+    "Lain nang ngitu, Cu. Masih ada sakali lagi, dangarakan patunjuknya baik-baik.",
+    "Balum cucuk, Cu. Jangan badadas, cuba takunakan lawan Nini amun masih bingung.",
+    "Salah saikit haja, Cu. Itihi ikon wan garakan tangan Nini di palataran."
+  ],
+  "wrong_missed_penutur": [
+    "Sayang banar, Cu... Nang bujur adalah \"{meaning}\". Nini simpan haja dahulu di ingatan kita.",
+    "Kada papa pang, Cu. Kata \"{form}\" ngitu artinya \"{meaning}\". Nini asa uyuh maulangi.",
+    "Ai, taliwat sabuting lagi... \"{form}\" artinya \"{meaning}\". Mudah-mudahan kata lain masih sawat tacatat."
+  ],
+  "low_energy_penutur": [
+    "*Uhuk...* Hadangi satumat, Cu. Nini maambil napas dahulu, hari sasain kadap.",
+    "*Uhuk...* Mata Nini mulai barat. Bagamat haja, Cu...",
+    "Tanaga Nini tinggal saikit lagi, Cu. Lakas catat kata nang sudah ikam mangarti..."
   ]
 }

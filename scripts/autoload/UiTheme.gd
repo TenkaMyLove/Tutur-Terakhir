@@ -32,15 +32,6 @@ func _box(bg: Color, border: Color, bw: int = 2, margin_x: int = 14, margin_y: i
 	return sb
 
 
-## Square slider knob with a dark rim.
-func _knob(fill: Color) -> ImageTexture:
-	var img := Image.create(24, 24, false, Image.FORMAT_RGBA8)
-	img.fill(INK)
-	img.fill_rect(Rect2i(3, 3, 18, 18), GOLD)
-	img.fill_rect(Rect2i(5, 5, 14, 14), fill)
-	return ImageTexture.create_from_image(img)
-
-
 func _build() -> Theme:
 	var th := Theme.new()
 	th.default_font_size = 22
@@ -105,9 +96,9 @@ func _build() -> Theme:
 	th.set_stylebox("slider", "HSlider", track)
 	th.set_stylebox("grabber_area", "HSlider", _box(GOLD, GOLD, 0, 0, 5))
 	th.set_stylebox("grabber_area_highlight", "HSlider", _box(Color("fff0b8"), GOLD, 0, 0, 5))
-	th.set_icon("grabber", "HSlider", _knob(Color("fff0b8")))
-	th.set_icon("grabber_highlight", "HSlider", _knob(Color.WHITE))
-	th.set_icon("grabber_disabled", "HSlider", _knob(Color("8a7a78")))
+	th.set_icon("grabber", "HSlider", ResourceLoader.load("res://assets/sprites/ui/slider_knob.png"))
+	th.set_icon("grabber_highlight", "HSlider", ResourceLoader.load("res://assets/sprites/ui/slider_knob_hover.png"))
+	th.set_icon("grabber_disabled", "HSlider", ResourceLoader.load("res://assets/sprites/ui/slider_knob_disabled.png"))
 	th.set_color("font_color", "CheckBox", CREAM)
 
 	# Tooltips

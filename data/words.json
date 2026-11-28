@@ -329,6 +329,226 @@
       "narrativeClue": "Disebut saat senja turun dan pelita belum dinyalakan",
       "icon": "icon_salau",
       "difficulty": 3
+    },
+    {
+      "id": "w31",
+      "form": "jukung",
+      "meaning": "perahu kayu tradisional",
+      "distractors": ["jembatan bambu", "rakit batang pisang", "kapal uap"],
+      "category": "benda",
+      "visualClue": "Nini maunjurkan tangan ka batang kayu babentuk kapal di atas banyu",
+      "narrativeClue": "Disambat Nini wayah malihat nang tatambat di tepian sungai wan dipakai ka pasar tarapung",
+      "icon": "icon_jukung",
+      "difficulty": 1
+    },
+    {
+      "id": "w32",
+      "form": "pangayuh",
+      "meaning": "dayung perahu",
+      "distractors": ["layar kain", "jangkar besi", "tali tambatan"],
+      "category": "benda",
+      "visualClue": "Gawi tangan Nini manggenggam bilah kayu panjang wan mangayuh banyu kiri kanan",
+      "narrativeClue": "Alat papan panjang di higa lawang nang dipakai manggarakakan jukung di sungai",
+      "icon": "icon_pangayuh",
+      "difficulty": 1
+    },
+    {
+      "id": "w33",
+      "form": "tanggui",
+      "meaning": "topi lebar daun nipah",
+      "distractors": ["payung kertas", "tudung saji", "tikar pandan"],
+      "category": "benda",
+      "visualClue": "Nini maangkat kadua tangan mamasang tutup kapala lebar anyaman daun di atas rambut",
+      "narrativeClue": "Dipakai urang kampung wayah baisukan wan panjual pasar tarapung supaya kada kapanasan matahari",
+      "icon": "icon_tanggui",
+      "difficulty": 1
+    },
+    {
+      "id": "w34",
+      "form": "lukah",
+      "meaning": "perangkap ikan bambu",
+      "distractors": ["keranjang buah", "kandang unggas", "jala lempar"],
+      "category": "benda",
+      "visualClue": "Nini mamagang wadah paring bulat panjang wan maningau ka dalam corongnya",
+      "narrativeClue": "Anyaman paring nang dipasang di pinggir banyu rawa gasan manangkap iwak hidup-hidup",
+      "icon": "icon_lukah",
+      "difficulty": 2
+    },
+    {
+      "id": "w35",
+      "form": "tawing",
+      "meaning": "dinding rumah",
+      "distractors": ["atap sirap", "lantai papan", "tangga kayu"],
+      "category": "benda",
+      "visualClue": "Nini batulih ka papan kayu tagak di balakang sidin lalu manapakinya bagamat",
+      "narrativeClue": "Bagian papan rumah nang badiri tagak, tempat manggantung tanggui wan pigura kaluarga",
+      "icon": "icon_tawing",
+      "difficulty": 1
+    },
+    {
+      "id": "w36",
+      "form": "tajau",
+      "meaning": "tempayan air tanah liat",
+      "distractors": ["panci logam", "kendi kecil", "bak mandi kayu"],
+      "category": "benda",
+      "visualClue": "Nini mamaragakan manimba banyu dingin matan wadah tanah liat ganal di bucu padu",
+      "narrativeClue": "Guci tanah liat ganal nang badiri di sudut dapur gasan manyimpan banyu dingin",
+      "icon": "icon_tajau",
+      "difficulty": 2
+    },
+    {
+      "id": "w37",
+      "form": "bapandir",
+      "meaning": "berbicara / mengobrol",
+      "distractors": ["bernyanyi merdu", "berbisik pelan", "membaca nyaring"],
+      "category": "tindakan",
+      "visualClue": "Nini condong ka muka, muntung bagarak wan tangan tabuka bakisah hangat badua",
+      "narrativeClue": "Disambat Nini wayah duduk badua di pelataran mahabari kisah bahari lawan cucu",
+      "icon": "icon_bapandir",
+      "difficulty": 1
+    },
+    {
+      "id": "w38",
+      "form": "maunjun",
+      "meaning": "memancing ikan",
+      "distractors": ["menjala udang", "menanam padi", "menggali tanah"],
+      "category": "tindakan",
+      "visualClue": "Nini mamagang joran paring panjang lalu manarik tali umpan ka atas",
+      "narrativeClue": "Gawian Kai di tepian sungai mamakai joran wan umpan cacing gasan mandapat iwak",
+      "icon": "icon_maunjun",
+      "difficulty": 2
+    },
+    {
+      "id": "w39",
+      "form": "manapas",
+      "meaning": "mencuci pakaian",
+      "distractors": ["menjahit robekan", "melipat kain", "menjemur tikar"],
+      "category": "tindakan",
+      "visualClue": "Kadua tangan Nini manggusuk wan mamaras kain basah babuih di hadapan sidin",
+      "narrativeClue": "Digawi di jamban sungai sabalum baju dijamur sampai banyu bilasannya masih tabawa",
+      "icon": "icon_manapas",
+      "difficulty": 2
+    },
+    {
+      "id": "w40",
+      "form": "bagawi",
+      "meaning": "bekerja",
+      "distractors": ["beristirahat", "bermain petak", "tidur siang"],
+      "category": "tindakan",
+      "visualClue": "Nini manggarakakan tangan bagawi kuat lalu manyapu paluh di dahi",
+      "narrativeClue": "Disambat wayah mangisahakan urang kampung bahuma wan manggawi macam-macam tugas matan pagi",
+      "icon": "icon_bagawi",
+      "difficulty": 2
+    },
+    {
+      "id": "w41",
+      "form": "badadas",
+      "meaning": "bergegas / terburu-buru",
+      "distractors": ["berjalan santai", "duduk diam", "menunggu lama"],
+      "category": "tindakan",
+      "visualClue": "Nini malambaiakan kadua tangan hancap sambil condong ka muka kaya manyuruh lakas",
+      "narrativeClue": "Kalakuan urang limbah awan kadap handak pulang hancap atawa naik tangga kada bagamat",
+      "icon": "icon_badadas",
+      "difficulty": 2
+    },
+    {
+      "id": "w42",
+      "form": "tagugur",
+      "meaning": "terjatuh",
+      "distractors": ["melompat tinggi", "terbang jauh", "berlari cepat"],
+      "category": "tindakan",
+      "visualClue": "Nini maangkat tangan tinggi lalu malapasakannya gugur ka bawah wan mata takajut",
+      "narrativeClue": "Kajadian amun banaik dahan tinggi atawa tangga licin kada bahati-hati kaya daun gugur ka tanah",
+      "icon": "icon_tagugur",
+      "difficulty": 2
+    },
+    {
+      "id": "w43",
+      "form": "ganal",
+      "meaning": "besar",
+      "distractors": ["kecil mungil", "panjang tipis", "kosong melompong"],
+      "category": "alam",
+      "visualClue": "Nini mambuka kadua langan lebar-lebar manunjukakan ukuran nang liwar luas",
+      "narrativeClue": "Ukuran iwak rawa nang diangkat ka dapur — tabanding jauh lawan anak iwak halus",
+      "icon": "icon_ganal",
+      "difficulty": 2
+    },
+    {
+      "id": "w44",
+      "form": "halui",
+      "meaning": "kecil",
+      "distractors": ["besar sekali", "luas lebar", "tinggi menjulang"],
+      "category": "alam",
+      "visualClue": "Nini mandakatakan ibu jari wan talunjuknya rapak-rapak manunjuk ukuran halus",
+      "narrativeClue": "Ukuran anak iwak sabiji jari atawa burung mungil nang bakicau di dahan",
+      "icon": "icon_halui",
+      "difficulty": 2
+    },
+    {
+      "id": "w45",
+      "form": "baisukan",
+      "meaning": "pagi hari",
+      "distractors": ["tengah malam", "hujan deras", "musim kemarau"],
+      "category": "alam",
+      "visualClue": "Nini manunjuk sinar matahari tarang nang hanyar naik matan timur",
+      "narrativeClue": "Waktu dingin pas burung bakicau wan urang kampung mulai turun bahuma sabalum siang",
+      "icon": "icon_baisukan",
+      "difficulty": 2
+    },
+    {
+      "id": "w46",
+      "form": "kamarian",
+      "meaning": "sore menjelang petang",
+      "distractors": ["fajar buta", "siang terik", "tengah malam"],
+      "category": "alam",
+      "visualClue": "Nini manadah tangan di dahi malihat matahari kuning-jingga turun ka subalah bukit",
+      "narrativeClue": "Waktu palita handak disulut wan angin sungai dingin wayah matahari parak tinggalam",
+      "icon": "icon_kamarian",
+      "difficulty": 3
+    },
+    {
+      "id": "w47",
+      "form": "kakanakan",
+      "meaning": "anak-anak",
+      "distractors": ["orang tua", "pedagang pasar", "tamu asing"],
+      "category": "kerabat",
+      "visualClue": "Nini maunjurkan tangan randah satinggi pinggang sambil malambai manis",
+      "narrativeClue": "Bubuhan halus di kampung nang dahulu bahambur datang ka pelataran mandangar kisah Nini",
+      "icon": "icon_kakanakan",
+      "difficulty": 2
+    },
+    {
+      "id": "w48",
+      "form": "bubuhan",
+      "meaning": "kelompok / sanak sekumpulan",
+      "distractors": ["musuh lama", "penjaga hutan", "orang asing"],
+      "category": "kerabat",
+      "visualClue": "Nini marantangakan kadua langan malingkari babarapa urang jadi satu kalumpuk",
+      "narrativeClue": "Sambatan gasan sakumpulan kaluarga wan urang kampung nang bakumpul basamaan di tikar",
+      "icon": "icon_bubuhan",
+      "difficulty": 3
+    },
+    {
+      "id": "w49",
+      "form": "takurihing",
+      "meaning": "tersenyum",
+      "distractors": ["menangis sedih", "menguap ngantuk", "cemberut kesal"],
+      "category": "perasaan",
+      "visualClue": "Muha Nini pina tarang manis, mata manyipit ceria wan jari manyantuh pipi",
+      "narrativeClue": "Ekspresi Nini wayah hati himung malihat kisah wan basa Banjar ikam catat samunyaan",
+      "icon": "icon_takurihing",
+      "difficulty": 3
+    },
+    {
+      "id": "w50",
+      "form": "marista",
+      "meaning": "bersedih hati / pilu",
+      "distractors": ["merasa bangga", "tertawa gembira", "terkejut kaget"],
+      "category": "perasaan",
+      "visualClue": "Nini manundukakan kapala bagamat, tangan mamegang dada lawan titik banyu mata",
+      "narrativeClue": "Rasa pilu di dada Nini amun takanang basa Banjar kada lagi disambati di kampung",
+      "icon": "icon_marista",
+      "difficulty": 3
     }
   ],
   "modeWordIds": {
@@ -336,9 +556,13 @@
       "w01", "w02", "w03", "w04", "w05", "w06", "w07", "w08", "w09", "w10",
       "w11", "w12", "w13", "w14", "w15", "w16", "w17", "w18", "w19", "w20"
     ],
+    "penutur": [
+      "w31", "w32", "w33", "w34", "w35", "w36", "w37", "w38", "w39", "w40",
+      "w41", "w42", "w43", "w44", "w45", "w46", "w47", "w48", "w49", "w50"
+    ],
     "akamsi": [
-      "w01", "w03", "w05", "w07", "w09", "w13", "w15", "w16", "w17", "w20",
-      "w21", "w22", "w23", "w24", "w25", "w26", "w27", "w28", "w29", "w30"
+      "w31", "w32", "w33", "w34", "w35", "w36", "w37", "w38", "w39", "w40",
+      "w41", "w42", "w43", "w44", "w45", "w46", "w47", "w48", "w49", "w50"
     ]
   }
 }

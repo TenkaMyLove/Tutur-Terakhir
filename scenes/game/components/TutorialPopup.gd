@@ -28,7 +28,10 @@ func _ready() -> void:
 
 
 func open() -> void:
-	_steps = GameData.tutorial_steps.duplicate()
+	var penutur := GameState.is_penutur()
+	_title.text = "Patunjuk gasan Penutur" if penutur else "Petunjuk untuk Pendatang"
+	_btn_skip.text = "Liwati" if penutur else "Lewati"
+	_steps = (GameData.tutorial_steps_penutur if penutur else GameData.tutorial_steps).duplicate()
 	_index = 0
 	visible = true
 	GameState.paused = true
@@ -44,7 +47,10 @@ func _refresh() -> void:
 	_body.text = str(step.get("text", ""))
 	_step_label.text = "%d / %d" % [_index + 1, _steps.size()]
 	var last := _index >= _steps.size() - 1
-	_btn_next.text = "Mulai berjalan" if last else "Lanjut"
+	if GameState.is_penutur():
+		_btn_next.text = "Mulai bajalan" if last else "Taruskan"
+	else:
+		_btn_next.text = "Mulai berjalan" if last else "Lanjut"
 	_btn_skip.visible = not last
 
 

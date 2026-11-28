@@ -40,11 +40,12 @@ var _bubble_timer: float = 0.0
 func _ready() -> void:
 	_setup_world()
 	_bubble.visible = false
-	_hint.text = "← → atau A/D untuk berjalan · Spasi: lanjut tutorial"
-	_btn_walk.text = "Jalan terus ←"
+	var penutur := GameState.is_penutur()
+	_hint.text = "← → atawa A/D gasan bajalan · Spasi: lanjut patunjuk" if penutur else "← → atau A/D untuk berjalan · Spasi: lanjut tutorial"
+	_btn_walk.text = "Bajalan tarus ←" if penutur else "Jalan terus ←"
 	_btn_walk.pressed.connect(_on_walk_pressed)
 	_btn_walk.visible = false
-	_player.position = Vector2(SPAWN_X, GROUND_Y)
+	_player.position = Vector2(SPAWN_X, GROUND_Y - 20.0)
 	_player.flip_h = true
 	_camera.position = Vector2(clampf(SPAWN_X, VIEW_W * 0.5, WORLD_WIDTH - VIEW_W * 0.5), VIEW_H * 0.5)
 	_camera.make_current()
@@ -56,7 +57,7 @@ func _ready() -> void:
 
 
 func _setup_world() -> void:
-	_bg.texture = PixelArt.approach_sky(PixelArt.APPROACH_SIZE)
+	_bg.texture = PixelArt.approach_bg()
 	_bg.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	_bg.centered = false
 	_bg.position = Vector2.ZERO
@@ -64,31 +65,30 @@ func _setup_world() -> void:
 	_tree.texture = PixelArt.tree_sprite()
 	_tree.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	_tree.centered = true
-	# 160px tall tree: place so trunk base sits on ground
-	_tree.position = Vector2(VIGNETTE_X, GROUND_Y - 80)
+	_tree.position = Vector2(VIGNETTE_X, GROUND_Y - 75.0)
 
 	_kid.texture = PixelArt.person_sprite("kid", 0)
 	_kid.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	_kid.centered = true
-	_kid.position = Vector2(VIGNETTE_X + 2, GROUND_Y - KID_CLIMB_Y)
+	_kid.position = Vector2(VIGNETTE_X + 14.0, GROUND_Y - KID_CLIMB_Y)
 
 	_mother.texture = PixelArt.person_sprite("mother", 0)
 	_mother.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	_mother.centered = true
-	_mother.position = Vector2(VIGNETTE_X + 42, GROUND_Y)
+	_mother.position = Vector2(VIGNETTE_X + 46.0, GROUND_Y - 21.0)
 	_mother.flip_h = true
 
 	_house.texture = PixelArt.house_far()
 	_house.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	_house.centered = true
-	_house.position = Vector2(ARRIVE_X - 10, GROUND_Y - 22)
+	_house.position = Vector2(ARRIVE_X - 10.0, GROUND_Y - 61.0)
 
 	_neighbor.texture = PixelArt.house_neighbor()
 	_neighbor.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	_neighbor.centered = true
-	_neighbor.position = Vector2(ARRIVE_X - 95, GROUND_Y - 10)
+	_neighbor.position = Vector2(275.0, GROUND_Y - 48.0)
 
-	_player.texture = PixelArt.person_sprite("player", 0)
+	_player.texture = PixelArt.person_sprite("player_idle", 0)
 	_player.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	_player.centered = true
 
@@ -121,14 +121,14 @@ func _spawn_decor() -> void:
 		post.texture = PixelArt.fence_post()
 		post.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 		post.centered = true
-		post.position = Vector2(x, GROUND_Y - 2)
+		post.position = Vector2(x, GROUND_Y - 14.0)
 		_decor.add_child(post)
-	for x in [280.0, 360.0, 740.0, 820.0]:
+	for x in [350.0, 450.0, 740.0, 820.0]:
 		var bush := Sprite2D.new()
 		bush.texture = PixelArt.bush_sprite()
 		bush.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 		bush.centered = true
-		bush.position = Vector2(x, GROUND_Y - 6)
+		bush.position = Vector2(x, GROUND_Y - 9.0)
 		_decor.add_child(bush)
 
 
@@ -136,7 +136,7 @@ func _on_tutorial_finished() -> void:
 	_can_move = true
 	GameState.paused = false
 	_btn_walk.visible = true
-	_hint.text = "Berjalanlah ke kiri menuju rumah Nenek Wati."
+	_hint.text = "Bajalanlah ka kiwa manuju rumah Nini Wati." if GameState.is_penutur() else "Berjalanlah ke kiri menuju rumah Nenek Wati."
 
 
 func _on_walk_pressed() -> void:
@@ -146,11 +146,12 @@ func _on_walk_pressed() -> void:
 
 func _process(delta: float) -> void:
 	_anim_t += delta
-	if _anim_t >= 0.28:
+	if _anim_t >= 0.24:
 		_anim_t = 0.0
-		_frame = (_frame + 1) % 2
+		_frame = (_frame + 1) % 4
 		_kid.texture = PixelArt.person_sprite("kid", _frame)
-		_kid.position.y = GROUND_Y - KID_CLIMB_Y - _frame * 2
+		_kid.position.y = GROUND_Y - KID_CLIMB_Y - (_frame % 2) * 2
+		_mother.texture = PixelArt.person_sprite("mother_shout" if _bubble.visible else "mother", _frame)
 
 	if _bubble.visible:
 		_bubble_timer -= delta
@@ -159,6 +160,7 @@ func _process(delta: float) -> void:
 			_bubble.visible = false
 
 	if not _can_move or _arrived:
+		_player.texture = PixelArt.person_sprite("player_idle", _frame)
 		_camera.position.x = clampf(_player.position.x, VIEW_W * 0.5, WORLD_WIDTH - VIEW_W * 0.5)
 		return
 
@@ -176,7 +178,7 @@ func _process(delta: float) -> void:
 		_player.flip_h = dir < 0.0
 		_player.texture = PixelArt.person_sprite("player", _frame)
 	else:
-		_player.texture = PixelArt.person_sprite("player", 0)
+		_player.texture = PixelArt.person_sprite("player_idle", _frame)
 
 	_camera.position = Vector2(clampf(_player.position.x, VIEW_W * 0.5, WORLD_WIDTH - VIEW_W * 0.5), VIEW_H * 0.5)
 
@@ -194,7 +196,7 @@ func _show_vignette() -> void:
 	_bubble_timer = 4.5
 	_bubble.reset_size()
 	_update_bubble_pos()
-	_hint.text = "Seorang ibu mengawasi anaknya di pohon…"
+	_hint.text = "Saikung uma maawasi anaknya di puhun…" if GameState.is_penutur() else "Seorang ibu mengawasi anaknya di pohon…"
 	AudioManager.play_sfx("sfx_click")
 
 
@@ -221,6 +223,6 @@ func _arrive() -> void:
 	_can_move = false
 	_auto_walk = false
 	_btn_walk.visible = false
-	_hint.text = "Kamu tiba di pelataran rumah Nenek…"
+	_hint.text = "Ikam sampai di palataran rumah Nini…" if GameState.is_penutur() else "Kamu tiba di pelataran rumah Nenek…"
 	await get_tree().create_timer(0.8).timeout
 	get_tree().change_scene_to_file("res://scenes/game/MainGame.tscn")

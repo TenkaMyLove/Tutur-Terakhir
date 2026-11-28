@@ -39,9 +39,9 @@
       "unlockedByDefault": true
     },
     "akamsi": {
-      "id": "akamsi",
-      "label": "Akamsi",
-      "subtitle": "Dialog Banjar berbeda + 10 kata baru; tebak dari gestur (setelah tamat Pendatang)",
+      "id": "penutur",
+      "label": "Penutur",
+      "subtitle": "100% Bahasa Banjar + 20 kata Banjar baru; tebak dari gestur, ikon & konteks (setelah tamat Pendatang)",
       "unlockedByDefault": false
     }
   }

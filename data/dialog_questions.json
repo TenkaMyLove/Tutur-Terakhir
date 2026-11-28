@@ -259,6 +259,126 @@
       "q_show": "Gestur ke udara senja; ikon langit remang tersorot.",
       "q_feel": "Suasana jadi lebih sunyi; mata Nenek menyipit mencari cahaya.",
       "q_who": "Keadaan langit dan halaman saat senja hampir malam."
+    },
+    "w31": {
+      "q_use": "Dipakai manyabarang sungai wan mambawa iwak atawa dagangan ka pasar tarapung.",
+      "q_show": "Itihi batang kayu lancip di atas banyu ngitu — Nini mamaragakan batulak di atasnya.",
+      "q_feel": "Goyang bagamat di banyu, tagal nyaman banar gasan urang tepian sungai.",
+      "q_who": "Tatambat di tepian banyu di muka atawa buntut rumah panggung."
+    },
+    "w32": {
+      "q_use": "Gasan manulak banyu matan kanan ka kiwa supaya jukung kawa maju.",
+      "q_show": "Lihat kadua tangan Nini manggenggam gagang kayu panjang wan mangayuh banyu.",
+      "q_feel": "Barat dikit amun arus deras, tagal jadi biasa amun hari-hari mangayuh.",
+      "q_who": "Disandarakan di higa lawang atawa diletakkan dalam jukung."
+    },
+    "w33": {
+      "q_use": "Dipakai di atas kapala supaya kada kapanasan matahari atawa kahujanan di sungai.",
+      "q_show": "Nini maangkat tutup kapala lebar matan anyaman daun nipah ngitu lalu mamasangnya.",
+      "q_feel": "Taduh wan sajuk di bawahnya biar panas tarang di tangah hari.",
+      "q_who": "Dipakai panjual di jukung wan digantung di paku tawing."
+    },
+    "w34": {
+      "q_use": "Direndam di banyu rawa supaya iwak masuk lewat corong anyaman wan kada kawa kaluar lagi.",
+      "q_show": "Nini mamagang paring anyaman bulat panjang wan maningau ka luang di ujungnya.",
+      "q_feel": "Rami banar amun diangkat baisukan wan hibak iwak di dalamnya.",
+      "q_who": "Dipasang di pinggir banyu rawa atawa sabat sungai."
+    },
+    "w35": {
+      "q_use": "Gasan manutupi rumah matan angin malam wan tempat manggantung bingkai foto kaluarga.",
+      "q_show": "Itihi Nini batulih lalu manapaki papan kayu nang badiri tagak di balakang sidin.",
+      "q_feel": "Karas wan kokoh — sudah puluhan tahun manahan angin wan hujan.",
+      "q_who": "Papan ulin nang mambatas ruang dalam rumah lawan pelataran."
+    },
+    "w36": {
+      "q_use": "Gasan manampung banyu barasih wan dingin supaya tahan lawas gasan minum atawa basuh.",
+      "q_show": "Nini manunjuk wadah tanah liat ganal baawak bulat lalu mamaragakan manimba matan dalam.",
+      "q_feel": "Banyunya sajuk banar biar hari tangah panasan.",
+      "q_who": "Badiri tenang di bucu tawing padu."
+    },
+    "w37": {
+      "q_use": "Gasan manyambung kisah, batakun kabar, wan bakawal supaya kada kasunyian.",
+      "q_show": "Itihi muntung Nini bagarak wan kadua tangan sidin tabuka ramah mahadap ikam.",
+      "q_feel": "Hangat di hati, kaya ada dingsanak nang datang maramii rumah.",
+      "q_who": "Digawi badua atawa basamaan wayah baduduk di pelataran."
+    },
+    "w38": {
+      "q_use": "Mambuang umpan wan kail di ujung tali gasan mandapatakan iwak segar matan sungai.",
+      "q_show": "Lihat tangan Nini mamagang joran paring panjang lalu manarik ka atas kaya ada tarikan.",
+      "q_feel": "Harus sabar mananti pelampung tagugur ka banyu.",
+      "q_who": "Digawi di pinggir banyu atawa di atas jukung pakai umpan cacing."
+    },
+    "w39": {
+      "q_use": "Mambarasihi tapih wan baju nang rigat di jamban sungai supaya wangi pulang.",
+      "q_show": "Nini manggusuk kain basah pakai sabun wan mamarasnya kuat-kuat di tangan.",
+      "q_feel": "Tangan basah sajuk kena banyu sungai, bau kain langsung barasih.",
+      "q_who": "Digawi di tepian sungai atawa dekat jamban banyu."
+    },
+    "w40": {
+      "q_use": "Manggawi macam-macam tugas di huma, di padu, atawa di sungai gasan kahidupan sahari-hari.",
+      "q_show": "Itihi Nini manggarakakan kadua tangan saban usaha lalu manyapu paluh di dahi.",
+      "q_feel": "Uyuh awaknya limbah saharian, tagal hati puas amun tuntung.",
+      "q_who": "Digawi urang kampung matan baisukan sampai kamarian."
+    },
+    "w41": {
+      "q_use": "Mancabut langkah atawa manggawi sesuatu hancap supaya kada tatinggal atawa kamalaman.",
+      "q_show": "Lihat Nini malambaiakan tangan hancap sambil condong ka muka kaya manyuruh lakas.",
+      "q_feel": "Gugup saikit wan napas tarasa capat maraga bapacu lawan waktu.",
+      "q_who": "Wayah urang kampung balakas bulik sabalum langit kadap."
+    },
+    "w42": {
+      "q_use": "Lain gawian nang dikahandaki — kajadian awak atawa benda lapas turun ka bawah matan tampat tinggi.",
+      "q_show": "Nini maangkat tangan tinggi lalu malapasakannya langsung turun ka tanah.",
+      "q_feel": "Takajut banar, jantung badabar pas malihatnya labuh ka bawah.",
+      "q_who": "Bisa tajadi di tangga licin, dahan kayu tinggi, atawa buah masak di pohon."
+    },
+    "w43": {
+      "q_use": "Manyambat ukuran benda atawa binatang nang liwar lebar wan panjang matan nang biasa.",
+      "q_show": "Itihi kadua langan Nini tabuka lebar banar manunjukakan wujud nang ganal.",
+      "q_feel": "Takagum malihat iwak saitu di sungai atawa wadah tanah liat nang tinggi.",
+      "q_who": "Cukup dibandingakan lawan ukuran anak iwak di higa jukung."
+    },
+    "w44": {
+      "q_use": "Manyambat ukuran nang tipis, mungil, wan sadikit — lawanan matan ukuran nang lebar.",
+      "q_show": "Lihat ibu jari wan talunjuk Nini baparak saikit haja manunjuk ukuran halus.",
+      "q_feel": "Sayang wan hati-hati mamagangnya maraga mungil banar.",
+      "q_who": "Kaya anak iwak sabiji jari atawa burung mungil di dahan."
+    },
+    "w45": {
+      "q_use": "Waktu pamulaan hari pas ambun masih basah wan urang hanyar bangun turun bahuma.",
+      "q_show": "Nini manunjuk arah matahari tarang nang hanyar manjingul di timur.",
+      "q_feel": "Udara masih sajuk wan sigar, burung-burung bakicau nyaring.",
+      "q_who": "Sabalum tangah hari panas naik tinggi."
+    },
+    "w46": {
+      "q_use": "Waktu parak habisan siang — matahari sudah randah wan palita handak disulut.",
+      "q_show": "Nini manadah tangan di dahi maningau matahari jingga turun ka subalah bukit.",
+      "q_feel": "Sajuk, tanang, tagal ada rasa handak habis waktu sabalum kadap.",
+      "q_who": "Antara siang hari wan malam, pas Nini baduduk di pelataran."
+    },
+    "w47": {
+      "q_use": "Bubuhan urang nang masih baumur halus nang katuju bamainan wan mandangar kisah urang tuha.",
+      "q_show": "Nini maunjurkan tangan randah satinggi pinggang sidin sambil malambai ceria.",
+      "q_feel": "Rami banar pelataran amun buhannya sudah datang bakumpul.",
+      "q_who": "Generasi hanyar di kampung nang mewarisi basa Banjar."
+    },
+    "w48": {
+      "q_use": "Manyambat sakumpulan urang nang baimbaian — dingsanak, jiran, atawa kawan sakampung.",
+      "q_show": "Nini marantangakan kadua langan malingkari babarapa urang jadi satu kalumpuk.",
+      "q_feel": "Hangat banar marasa kada basaurangan di kampung.",
+      "q_who": "Urang-urang kampung nang duduk baimbaian di atas tikar."
+    },
+    "w49": {
+      "q_use": "Manunjukakan rasa himung di muha lawan bibir tatarik naik wan mata ceria.",
+      "q_show": "Itihi muha Nini pina tarang, mata manyipit hangat wan jari manyantuh pipi.",
+      "q_feel": "Ringan banar di dada, sabarataan rasa uyuh hilang.",
+      "q_who": "Kajadian di muha Nini wayah malihat basa Banjar tacatat."
+    },
+    "w50": {
+      "q_use": "Rasa pilu dalam dada wayah takanang sesuatu nang hilang atawa jauh di parantauan.",
+      "q_show": "Nini manundukakan kapala bagamat, tangan mamegang dada lawan titik banyu mata.",
+      "q_feel": "Barat di hati, rasa handak manangis amun mangingat basa kita sunyi.",
+      "q_who": "Perasaan dalam hati Nini sabalum ikam datang manulis kisah ini."
     }
   }
 }

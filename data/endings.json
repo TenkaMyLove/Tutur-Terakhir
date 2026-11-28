@@ -40,5 +40,47 @@
         "Tapi sore masih bisa diulang. Dengarkan kembali ceritanya dengan lebih saksama."
       ]
     }
+  },
+  "endings_penutur": {
+    "full": {
+      "id": "full",
+      "title": "Manang – Warisan Panuh",
+      "image": "end_win",
+      "lines": [
+        "Dua puluh matan dua puluh kata basa Banjar bahasil ikam catat sabalum malam datang.",
+        "Kakanakan kampung badatangan ka pelataran, baduduk malingkar mandangarakan Nini Wati wan maumpati samunyaan kisah kadada sabuting kata pun nang tatinggal.",
+        "Kamarian manutup hari lawan hangat — basa Banjar hidup pulang di ilat bubuhan hanyar."
+      ]
+    },
+    "legacy": {
+      "id": "legacy",
+      "title": "Manang – Warisan",
+      "image": "end_win",
+      "lines": [
+        "Hampir samunyaan kata bahasil ikam salamatakan sabalum tanaga Nini habis.",
+        "Kakanakan kampung baduduk di pelataran, maulangi kata-kata nang sudah ikam catat dalam buku kosakata.",
+        "Nini Wati takurihing lega. Kisah kamarian ini kawa ditarusakan lagi isuk hari."
+      ]
+    },
+    "thin": {
+      "id": "thin",
+      "title": "Manang – Warisan Tipis",
+      "image": "end_win",
+      "lines": [
+        "Lima balas kata labih bahasil tacatat di detik-detik pahabisan kamarian.",
+        "Ada babarapa kata nang sawat tatinggal, tagal kakanakan kampung sudah mulai maumpati tutur Nini Wati lawan rasa handak tahu.",
+        "Masih ada banih basa Banjar nang tasalamatakan malam ini."
+      ]
+    },
+    "lose": {
+      "id": "lose",
+      "title": "Kalah – Sunyi Malam",
+      "image": "end_lose",
+      "lines": [
+        "Lampu palita bakadip bagamat di pelataran nang mulai kadap.",
+        "Nini Wati taguring uyuh sabalum cukup banyak kata sawat tacatat. Sabagian tutur ikut taduh dalam sunyi malam.",
+        "Tagal kamarian masih kawa diulang. Dangarakan pulang kisah Nini wan itihi gawi tangan sidin baik-baik."
+      ]
+    }
   }
 }

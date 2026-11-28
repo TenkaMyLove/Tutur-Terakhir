@@ -9,7 +9,7 @@ Duduk bersama Nenek Wati di pelataran rumahnya saat senja. Tebak makna kata dari
 | Mode | Isi |
 | :--- | :--- |
 | **Pendatang** | Cerita berbahasa Indonesia + 20 kata Banjar bergaris bawah. Cocok untuk pemain baru. |
-| **Akamsi** | Dialog Banjar **berbeda** (bukan terjemahan 1:1), campuran **10 kata lama + 10 kata baru**. Tebak dari gestur, ikon, dan pertanyaan. Terbuka setelah tamat Mode Pendatang (≥15/20 benar). |
+| **Penutur** | **100% Bahasa Banjar** dengan **20 kata Banjar baru**. Pemain bertanya dalam Bahasa Indonesia dan Nenek menjawab dalam Bahasa Banjar; tebak dari gestur, ikon, dan konteks. Terbuka setelah tamat Mode Pendatang (≥15/20 benar). |
 
 ## Cara main
 
@@ -30,9 +30,10 @@ Kontrol: klik / Spasi untuk dialog; A/D atau tombol untuk berjalan di scene pend
 ## Struktur
 
 ```
+assets/        # Aset sprite pixel art (Aseprite & FigCraft) dan thumbnail
 data/          # Cerita, kosakata, pertanyaan, ending, config
 scenes/        # Title, approach, main game, vocab, ending
-scripts/       # Autoload (GameState, GameData, …) + PixelArt procedural
+scripts/       # Autoload (GameState, GameData, …) & loader PixelArt
 ```
 
 ## Kredit

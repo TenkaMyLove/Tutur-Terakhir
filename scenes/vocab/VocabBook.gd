@@ -36,6 +36,7 @@ func _ready() -> void:
 func open(focus_word_id: String = "") -> void:
 	visible = true
 	GameState.paused = true
+	$Root/Panel/Margin/HBox/Left/ListTitle.text = "Buku Kata" if GameState.is_penutur() else "Buku Kosakata"
 	AudioManager.play_sfx("sfx_book_open")
 	refresh()
 	if focus_word_id != "" and GameState.vocab.has(focus_word_id):
@@ -79,7 +80,7 @@ func refresh() -> void:
 		_select_word(_selected_id)
 	elif _list.item_count == 0:
 		_clear_detail()
-		_hint.text = "Belum ada kata. Dengarkan cerita Nenek dulu."
+		_hint.text = "Balum ada kata. Dangarakan kisah Nini dahulu." if GameState.is_penutur() else "Belum ada kata. Dengarkan cerita Nenek dulu."
 
 
 func _on_item_selected(index: int) -> void:
@@ -99,8 +100,9 @@ func _select_word(word_id: String) -> void:
 	var st: int = GameState.vocab[word_id]["status"]
 	var attempts: int = int(GameState.vocab[word_id]["attempts"])
 	var max_a: int = int(GameData.config.get("game", {}).get("maxAttemptsPerWord", 2))
+	var penutur := GameState.is_penutur()
 	if st == GameState.WordStatus.BELUM:
-		_hint.text = "Percobaan %d/%d — pilih arti yang paling cocok." % [attempts + 1, max_a]
+		_hint.text = ("Cubaan %d/%d — pilih arti nang paling cucuk." if penutur else "Percobaan %d/%d — pilih arti yang paling cocok.") % [attempts + 1, max_a]
 		var choices := GameState.get_choices(word_id)
 		for i in _choice_buttons.size():
 			var btn := _choice_buttons[i]
@@ -111,10 +113,10 @@ func _select_word(word_id: String) -> void:
 			else:
 				btn.visible = false
 	elif st == GameState.WordStatus.BENAR:
-		_hint.text = "Terkunci benar: %s" % str(word.get("meaning", ""))
+		_hint.text = ("Takunci bujur: %s" if penutur else "Terkunci benar: %s") % str(word.get("meaning", ""))
 		_hide_choices()
 	else:
-		_hint.text = "Terlewat. Arti: %s" % str(word.get("meaning", ""))
+		_hint.text = ("Taliwat. Arti: %s" if penutur else "Terlewat. Arti: %s") % str(word.get("meaning", ""))
 		_hide_choices()
 	# Sync list selection
 	for i in _list.item_count:
