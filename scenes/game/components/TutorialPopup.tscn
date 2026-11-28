@@ -39,12 +39,6 @@ theme_override_colors/font_color = Color(1, 0.9, 0.7, 1)
 text = "Petunjuk"
 horizontal_alignment = 1
 
-[node name="Speaker" type="Label" parent="Center/Panel/Margin/VBox"]
-theme_override_font_sizes/font_size = 22
-theme_override_colors/font_color = Color(1, 0.82, 0.5, 1)
-text = "Nenek Wati"
-horizontal_alignment = 1
-
 [node name="Body" type="Label" parent="Center/Panel/Margin/VBox"]
 custom_minimum_size = Vector2(720, 120)
 theme_override_font_sizes/font_size = 24

@@ -33,8 +33,6 @@ func _refresh_modes() -> void:
 	var penutur := GameData.get_mode("penutur")
 	_btn_pendatang.text = "Mode %s" % str(normal.get("label", "Pendatang"))
 	_btn_akamsi.text = "Mode %s" % str(penutur.get("label", "Penutur"))
-	$Root/Modes/PendatangHint.text = str(normal.get("subtitle", ""))
-	$Root/Modes/AkamsiHint.text = str(penutur.get("subtitle", ""))
 
 
 func _on_pendatang() -> void:

@@ -4,7 +4,6 @@ signal finished
 
 @onready var _panel: PanelContainer = $Center/Panel
 @onready var _title: Label = $Center/Panel/Margin/VBox/Title
-@onready var _speaker: Label = $Center/Panel/Margin/VBox/Speaker
 @onready var _body: Label = $Center/Panel/Margin/VBox/Body
 @onready var _step_label: Label = $Center/Panel/Margin/VBox/StepLabel
 @onready var _btn_next: Button = $Center/Panel/Margin/VBox/Buttons/NextBtn
@@ -43,7 +42,6 @@ func _refresh() -> void:
 		_close()
 		return
 	var step: Dictionary = _steps[_index]
-	_speaker.text = str(step.get("speaker", "Narator"))
 	_body.text = str(step.get("text", ""))
 	_step_label.text = "%d / %d" % [_index + 1, _steps.size()]
 	var last := _index >= _steps.size() - 1
