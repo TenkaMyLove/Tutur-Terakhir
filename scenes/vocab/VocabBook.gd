@@ -20,6 +20,7 @@ func _ready() -> void:
 	visible = false
 	_style_panel($Root/Panel)
 	_close_btn.pressed.connect(close)
+	AudioManager.bind_hover_sfx(_close_btn)
 	_list.item_selected.connect(_on_item_selected)
 	for i in 4:
 		var btn := Button.new()
@@ -28,6 +29,7 @@ func _ready() -> void:
 		btn.add_theme_font_size_override("font_size", 22)
 		btn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		btn.pressed.connect(_on_choice_pressed.bind(i))
+		AudioManager.bind_hover_sfx(btn)
 		_choices.add_child(btn)
 		_choice_buttons.append(btn)
 	GameState.words_changed.connect(refresh)
@@ -85,6 +87,8 @@ func refresh() -> void:
 
 func _on_item_selected(index: int) -> void:
 	var wid: String = str(_list.get_item_metadata(index))
+	if wid != _selected_id:
+		AudioManager.play_sfx("sfx_click", 1.05, -5.0)
 	_select_word(wid)
 
 

@@ -257,8 +257,8 @@ func submit_guess(word_id: String, choice: String) -> String:
 	entry["attempts"] = int(entry["attempts"]) + 1
 	_apply_energy(float(e.get("onWrong", -8.0)))
 	_apply_trust(int(t.get("onWrong", -15)))
-	AudioManager.play_sfx("sfx_wrong")
 	if int(entry["attempts"]) >= max_attempts:
+		AudioManager.play_sfx("sfx_wrong", 0.68, -3.0)
 		entry["status"] = WordStatus.TERLEWAT
 		set_nenek_state("tired")
 		words_changed.emit()
@@ -266,6 +266,7 @@ func submit_guess(word_id: String, choice: String) -> String:
 		var tmpl := GameData.pick_reaction("wrong_missed", is_penutur())
 		_maybe_auto_end()
 		return TextParser.format_template(tmpl, {"meaning": meaning, "form": form})
+	AudioManager.play_sfx("sfx_wrong", 0.90, -5.0)
 	set_nenek_state("correct")
 	words_changed.emit()
 	guess_resolved.emit(word_id, "wrong_first")

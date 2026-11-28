@@ -38,6 +38,8 @@ var _last_sky_bucket: int = -1
 var _nenek_frame: int = 0
 var _nenek_timer: float = 0.0
 var _reaction_queue: String = ""
+var _prev_highlights: Array = []
+var _type_sound_step: int = 0
 
 
 func _ready() -> void:
@@ -63,6 +65,8 @@ func _ready() -> void:
 	_btn_book.pressed.connect(_on_open_book)
 	_btn_pause.pressed.connect(_on_pause)
 	_btn_end.pressed.connect(_on_end_pressed)
+	for b in [_btn_book, _btn_pause, _btn_end]:
+		AudioManager.bind_hover_sfx(b)
 	_dialog_text.meta_clicked.connect(_on_word_meta)
 	# Non-meta clicks bubble from RichTextLabel; meta clicks are accept_event()'d.
 	$Dialog.gui_input.connect(_on_dialog_gui_input)
@@ -94,12 +98,20 @@ func _process(delta: float) -> void:
 	_refresh_sky(false)
 	_animate_nenek(delta)
 	if _typing and not GameState.paused:
+		var parsed := _dialog_text.get_parsed_text()
+		var total := _dialog_text.get_total_character_count()
 		_type_accum += delta * TYPEWRITER_CPS * SaveManager.text_scale()
 		while _type_accum >= 1.0:
 			_type_accum -= 1.0
 			_visible_chars += 1
 			_dialog_text.visible_characters = _visible_chars
-			if _visible_chars >= _dialog_text.get_total_character_count():
+			if _visible_chars <= parsed.length():
+				var ch := parsed.substr(_visible_chars - 1, 1)
+				if ch != " " and ch != "\n" and ch != "." and ch != ",":
+					_type_sound_step += 1
+					if _type_sound_step % 3 == 1:
+						AudioManager.play_sfx("sfx_blip", randf_range(0.76, 0.88), 0.0)
+			if _visible_chars >= total:
 				_finish_typing()
 				break
 
@@ -131,6 +143,7 @@ func _build_icons() -> void:
 		btn.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 		btn.tooltip_text = str(GameData.get_word(wid).get("form", wid))
 		btn.pressed.connect(_on_icon_pressed.bind(wid))
+		AudioManager.bind_hover_sfx(btn)
 		_icons_row.add_child(btn)
 		_icon_buttons[wid] = btn
 
@@ -147,6 +160,7 @@ func _build_question_buttons() -> void:
 		btn.add_theme_font_size_override("font_size", 18)
 		var qid: String = str(q.get("id", ""))
 		btn.pressed.connect(_on_question.bind(qid))
+		AudioManager.bind_hover_sfx(btn)
 		_questions.add_child(btn)
 
 
@@ -182,6 +196,7 @@ func _present_text(raw: String, parse_tags: bool) -> void:
 	_dialog_text.append_text(_full_bbcode)
 	_dialog_text.visible_characters = 0
 	_visible_chars = 0
+	_type_sound_step = 0
 	_typing = true
 	_type_accum = 0.0
 	_awaiting_advance = false
@@ -303,6 +318,7 @@ func _on_energy(value: float) -> void:
 			_low_energy_warned = true
 			_reaction_queue = GameState.get_low_energy_line()
 			GameState.set_nenek_state("tired")
+			AudioManager.play_sfx("sfx_wrong", 0.65, -7.0)
 	else:
 		_energy_bar.modulate = Color.WHITE
 	# Rebuild sky only when energy crosses ~5% buckets (web-friendly).
@@ -346,6 +362,14 @@ func _on_nenek_state(state: String) -> void:
 
 
 func _on_highlights(icon_ids: Array) -> void:
+	var newly_highlighted := false
+	for wid in icon_ids:
+		if not (wid in _prev_highlights):
+			newly_highlighted = true
+			break
+	if newly_highlighted and not icon_ids.is_empty():
+		AudioManager.play_sfx("sfx_hover", 1.25, -4.0)
+	_prev_highlights = icon_ids.duplicate()
 	for wid in _icon_buttons.keys():
 		var btn: TextureButton = _icon_buttons[wid]
 		var hl: bool = wid in icon_ids

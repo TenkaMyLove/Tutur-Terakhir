@@ -40,6 +40,9 @@ func _ready() -> void:
 		_btn_menu.text = "Menu utama"
 	_btn_replay.pressed.connect(_on_replay)
 	_btn_menu.pressed.connect(_on_menu)
+	AudioManager.bind_hover_sfx(_btn_replay)
+	AudioManager.bind_hover_sfx(_btn_menu)
+	AudioManager.stop_ambience()
 	if is_win:
 		AudioManager.play_bgm("bgm_win")
 	else:

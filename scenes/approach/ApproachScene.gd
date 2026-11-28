@@ -47,6 +47,7 @@ func _ready() -> void:
 	_hint.text = "← → atawa A/D gasan bajalan · Spasi: lanjut patunjuk" if penutur else "← → atau A/D untuk berjalan · Spasi: lanjut tutorial"
 	_btn_walk.text = "Bajalan tarus ←" if penutur else "Jalan terus ←"
 	_btn_walk.pressed.connect(_on_walk_pressed)
+	AudioManager.bind_hover_sfx(_btn_walk)
 	_btn_walk.visible = false
 	_player.position = Vector2(SPAWN_X, _surface_y_at(SPAWN_X) - PLAYER_FOOT_OFFSET)
 	_player.flip_h = true
@@ -148,10 +149,12 @@ func _on_walk_pressed() -> void:
 
 
 func _process(delta: float) -> void:
+	var frame_advanced := false
 	_anim_t += delta
 	if _anim_t >= 0.24:
 		_anim_t = 0.0
 		_frame = (_frame + 1) % 4
+		frame_advanced = true
 		_kid.texture = PixelArt.person_sprite("kid", _frame)
 		_kid.position.y = GROUND_Y - KID_CLIMB_Y - (_frame % 2) * 2
 		_mother.texture = PixelArt.person_sprite("mother_shout" if _bubble.visible else "mother", _frame)
@@ -181,6 +184,8 @@ func _process(delta: float) -> void:
 		_player.position.y = _surface_y_at(_player.position.x) - PLAYER_FOOT_OFFSET
 		_player.flip_h = dir < 0.0
 		_player.texture = PixelArt.person_sprite("player", _frame)
+		if frame_advanced and (_frame % 2 == 1):
+			AudioManager.play_footstep(_player.position.x < 194.0)
 	else:
 		_player.position.y = _surface_y_at(_player.position.x) - PLAYER_FOOT_OFFSET
 		_player.texture = PixelArt.person_sprite("player_idle", _frame)
@@ -202,7 +207,7 @@ func _show_vignette() -> void:
 	_bubble.reset_size()
 	_update_bubble_pos()
 	_hint.text = "Saikung uma maawasi anaknya di puhun…" if GameState.is_penutur() else "Seorang ibu mengawasi anaknya di pohon…"
-	AudioManager.play_sfx("sfx_click")
+	AudioManager.play_sfx("sfx_hover", 1.15, -4.0)
 
 
 func _update_bubble_pos() -> void:

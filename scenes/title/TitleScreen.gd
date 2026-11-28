@@ -20,8 +20,11 @@ func _ready() -> void:
 	_btn_akamsi.pressed.connect(_on_akamsi)
 	_btn_settings.pressed.connect(_on_settings)
 	_btn_quit.pressed.connect(_on_quit)
+	for b in [_btn_pendatang, _btn_akamsi, _btn_settings, _btn_quit]:
+		AudioManager.bind_hover_sfx(b)
 	_refresh_modes()
 	AudioManager.play_bgm("bgm_main")
+	AudioManager.play_ambience("amb_cricket")
 
 
 func _refresh_modes() -> void:

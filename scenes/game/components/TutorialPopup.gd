@@ -23,6 +23,8 @@ func _ready() -> void:
 	_panel.add_theme_stylebox_override("panel", sb)
 	_btn_next.pressed.connect(_on_next)
 	_btn_skip.pressed.connect(_on_skip)
+	AudioManager.bind_hover_sfx(_btn_next)
+	AudioManager.bind_hover_sfx(_btn_skip)
 	_title.text = "Petunjuk untuk Pendatang"
 
 

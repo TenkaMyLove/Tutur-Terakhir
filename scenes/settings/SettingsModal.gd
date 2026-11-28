@@ -32,9 +32,12 @@ func _ready() -> void:
 	_master.value_changed.connect(_on_master)
 	_bgm.value_changed.connect(_on_bgm)
 	_sfx.value_changed.connect(_on_sfx)
+	_sfx.drag_ended.connect(_on_sfx_drag_ended)
 	_text_size.item_selected.connect(_on_text_size)
 	_resume_btn.pressed.connect(close)
 	_menu_btn.pressed.connect(_on_menu)
+	AudioManager.bind_hover_sfx(_resume_btn)
+	AudioManager.bind_hover_sfx(_menu_btn)
 	_menu_btn.visible = show_menu_button
 
 
@@ -46,6 +49,7 @@ func open(p_show_menu: bool = true) -> void:
 
 
 func close() -> void:
+	AudioManager.play_sfx("sfx_click")
 	SaveManager.save()
 	AudioManager.refresh_volumes()
 	visible = false
@@ -68,12 +72,18 @@ func _on_sfx(v: float) -> void:
 	AudioManager.refresh_volumes()
 
 
+func _on_sfx_drag_ended(_value_changed: bool) -> void:
+	AudioManager.play_sfx("sfx_click")
+
+
 func _on_text_size(idx: int) -> void:
+	AudioManager.play_sfx("sfx_click")
 	SaveManager.text_size = idx
 	SaveManager.save()
 
 
 func _on_menu() -> void:
+	AudioManager.play_sfx("sfx_click")
 	SaveManager.save()
 	GameState.session_active = false
 	GameState.paused = false

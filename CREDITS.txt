@@ -1,0 +1,49 @@
+Melestarikan: Tutur Terakhir — Audio & Asset Credits
+======================================================
+
+Background Music (CC BY 4.0)
+----------------------------
+- bgm_main.ogg: "Guitar Gentle" by PeriTune
+  Source: https://peritune.com/blog/2016/12/16/guitar_gentle/
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+- bgm_win.ogg: "Breeze" by PeriTune
+  Source: https://peritune.com/blog/2017/03/02/breeze/
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+- bgm_lose.ogg: "Memories2" by PeriTune
+  Source: https://peritune.com/blog/2015/10/06/memories2/
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+Ambience & Sound Effects (CC0 1.0 Public Domain)
+------------------------------------------------
+- amb_cricket.ogg: "Crickets Ambient Noise (Loopable)" by Wolfgang_
+  Source: https://opengameart.org/content/crickets-ambient-noise-loopable
+  License: CC0 1.0 Universal
+
+- sfx_click.wav, sfx_hover.wav, sfx_blip.wav: "51 UI Sound Effects (Buttons, Switches, and Clicks)" (click2, rollover2, click5) by Kenney (kenney.nl)
+  Source: https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks
+  License: CC0 1.0 Universal
+
+- sfx_book_open.ogg, sfx_book_close.ogg: "10 Book Page Flips" (book_flip.1, book_flip.4) by StarNinjas
+  Source: https://opengameart.org/content/10-book-page-flips
+  License: CC0 1.0 Universal
+
+- sfx_correct.ogg: "Pleasing Bell Sound Effect" by Spring Spring
+  Source: https://opengameart.org/content/pleasing-bell-sound-effect
+  License: CC0 1.0 Universal
+
+- sfx_wrong.wav: "RPG Sound Pack" (wood-small) by artisticdude
+  Source: https://opengameart.org/content/rpg-sound-pack
+  License: CC0 1.0 Universal
+
+- sfx_step_dirt_1.ogg, sfx_step_dirt_2.ogg, sfx_step_wood_1.ogg, sfx_step_wood_2.ogg: "Fantozzi's Footsteps (Grass/Sand & Stone)" by Fantozzi
+  Source: https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+  License: CC0 1.0 Universal
+
+Visuals & Narrative
+-------------------
+- Sprites, UI art, story text, and Bahasa Banjar localization curated for "Melestarikan: Tutur Terakhir".
