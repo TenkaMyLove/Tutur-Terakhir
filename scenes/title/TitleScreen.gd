@@ -31,7 +31,7 @@ func _refresh_modes() -> void:
 	var unlocked := SaveManager.is_akamsi_unlocked()
 	_btn_akamsi.disabled = not unlocked
 	_akamsi_lock.visible = not unlocked
-	_akamsi_lock.text = "Terkunci — tamatkan Mode Pendatang dulu"
+	_akamsi_lock.text = "Tamatkan Mode Pendatang Untuk Membuka Mode Penutur"
 	var normal := GameData.get_mode("normal")
 	var penutur := GameData.get_mode("penutur")
 	_btn_pendatang.text = "Mode %s" % str(normal.get("label", "Pendatang"))
