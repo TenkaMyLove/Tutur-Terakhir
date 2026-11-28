@@ -66,6 +66,7 @@ func _ready() -> void:
 	_btn_pause.pressed.connect(_on_pause)
 	_btn_end.pressed.connect(_on_end_pressed)
 	for b in [_btn_book, _btn_pause, _btn_end]:
+		b.focus_mode = Control.FOCUS_NONE
 		AudioManager.bind_hover_sfx(b)
 	_dialog_text.meta_clicked.connect(_on_word_meta)
 	# Non-meta clicks bubble from RichTextLabel; meta clicks are accept_event()'d.
@@ -142,6 +143,7 @@ func _build_icons() -> void:
 		btn.texture_normal = PixelArt.icon_for_word(wid, false)
 		btn.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 		btn.tooltip_text = str(GameData.get_word(wid).get("form", wid))
+		btn.focus_mode = Control.FOCUS_NONE
 		btn.pressed.connect(_on_icon_pressed.bind(wid))
 		AudioManager.bind_hover_sfx(btn)
 		_icons_row.add_child(btn)
@@ -158,6 +160,7 @@ func _build_question_buttons() -> void:
 		btn.custom_minimum_size = Vector2(0, 52)
 		btn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		btn.add_theme_font_size_override("font_size", 18)
+		btn.focus_mode = Control.FOCUS_NONE
 		var qid: String = str(q.get("id", ""))
 		btn.pressed.connect(_on_question.bind(qid))
 		AudioManager.bind_hover_sfx(btn)
