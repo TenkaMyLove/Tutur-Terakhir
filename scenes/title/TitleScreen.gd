@@ -15,7 +15,7 @@ func _ready() -> void:
 	_bg.texture = PixelArt.menu_bg()
 	_bg.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	_title.text = str(GameData.config.get("game", {}).get("title", "Tutur Terakhir"))
-	_subtitle.text = "Rekam tutur terakhir sebelum senja selesai"
+	_subtitle.text = "Rekam tutur terakhir sebelum malam tiba"
 	_btn_pendatang.pressed.connect(_on_pendatang)
 	_btn_akamsi.pressed.connect(_on_akamsi)
 	_btn_settings.pressed.connect(_on_settings)
