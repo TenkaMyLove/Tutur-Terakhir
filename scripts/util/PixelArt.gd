@@ -1,8 +1,7 @@
 class_name PixelArt
 extends RefCounted
 
-## Asset loader and AtlasTexture slicer for pre-rendered Aseprite PNG sprites.
-## Zero procedural pixel drawing at runtime.
+## Loads sprite sheets and slices AtlasTexture frames for characters, icons, and backgrounds.
 
 const SPRITES_DIR := "res://assets/sprites/"
 

@@ -30,7 +30,7 @@ Kontrol: klik / Spasi untuk dialog; A/D atau tombol untuk berjalan di scene pend
 ## Struktur
 
 ```
-assets/        # Aset sprite pixel art (Aseprite & FigCraft) dan thumbnail
+assets/        # Aset sprite pixel art dan thumbnail
 data/          # Cerita, kosakata, pertanyaan, ending, config
 scenes/        # Title, approach, main game, vocab, ending
 scripts/       # Autoload (GameState, GameData, …) & loader PixelArt
