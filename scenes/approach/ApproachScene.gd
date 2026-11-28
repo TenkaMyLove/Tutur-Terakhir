@@ -9,9 +9,12 @@ const VIEW_W := 640.0 ## visible world width (1280 / camera zoom 2)
 const VIEW_H := 360.0
 const PLAYER_SPEED := 72.0
 const SPAWN_X := 1040.0
-const ARRIVE_X := 110.0
+const HOUSE_X := 100.0
+const HOUSE_Y := 219.0 ## GROUND_Y - 61.0 (matches stilts resting at GROUND_Y)
+const ARRIVE_X := 156.0 ## open glowing porch deck under the pelita lantern beside tungku
 const VIGNETTE_X := 620.0
 const KID_CLIMB_Y := 34.0 ## offset above ground (lower trunk/branch)
+const PLAYER_FOOT_OFFSET := 22.0
 
 @onready var _camera: Camera2D = $Camera2D
 @onready var _player: Sprite2D = $World/Player
@@ -45,7 +48,7 @@ func _ready() -> void:
 	_btn_walk.text = "Bajalan tarus ←" if penutur else "Jalan terus ←"
 	_btn_walk.pressed.connect(_on_walk_pressed)
 	_btn_walk.visible = false
-	_player.position = Vector2(SPAWN_X, GROUND_Y - 20.0)
+	_player.position = Vector2(SPAWN_X, _surface_y_at(SPAWN_X) - PLAYER_FOOT_OFFSET)
 	_player.flip_h = true
 	_camera.position = Vector2(clampf(SPAWN_X, VIEW_W * 0.5, WORLD_WIDTH - VIEW_W * 0.5), VIEW_H * 0.5)
 	_camera.make_current()
@@ -81,7 +84,7 @@ func _setup_world() -> void:
 	_house.texture = PixelArt.house_far()
 	_house.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	_house.centered = true
-	_house.position = Vector2(ARRIVE_X - 10.0, GROUND_Y - 61.0)
+	_house.position = Vector2(HOUSE_X, HOUSE_Y)
 
 	_neighbor.texture = PixelArt.house_neighbor()
 	_neighbor.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
@@ -174,10 +177,12 @@ func _process(delta: float) -> void:
 			dir -= 1.0
 
 	if dir != 0.0:
-		_player.position.x = clampf(_player.position.x + dir * PLAYER_SPEED * delta, ARRIVE_X - 20.0, SPAWN_X)
+		_player.position.x = clampf(_player.position.x + dir * PLAYER_SPEED * delta, ARRIVE_X - 4.0, SPAWN_X)
+		_player.position.y = _surface_y_at(_player.position.x) - PLAYER_FOOT_OFFSET
 		_player.flip_h = dir < 0.0
 		_player.texture = PixelArt.person_sprite("player", _frame)
 	else:
+		_player.position.y = _surface_y_at(_player.position.x) - PLAYER_FOOT_OFFSET
 		_player.texture = PixelArt.person_sprite("player_idle", _frame)
 
 	_camera.position = Vector2(clampf(_player.position.x, VIEW_W * 0.5, WORLD_WIDTH - VIEW_W * 0.5), VIEW_H * 0.5)
@@ -214,6 +219,21 @@ func _update_bubble_pos() -> void:
 	if bh < 8.0:
 		bh = 60.0
 	_bubble.position = screen_pos + Vector2(-bw * 0.5, -half_h - bh - 12.0)
+
+
+func _surface_y_at(wx: float) -> float:
+	## Step-by-step elevation matching house_nenek.png stairs (top-left at 10, 154; deck at 254).
+	if wx >= 194.0:
+		return GROUND_Y
+	if wx >= 189.0:
+		return 274.0
+	if wx >= 185.0:
+		return 269.0
+	if wx >= 181.0:
+		return 264.0
+	if wx >= 176.0:
+		return 259.0
+	return 254.0
 
 
 func _arrive() -> void:
