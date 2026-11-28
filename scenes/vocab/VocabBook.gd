@@ -9,7 +9,7 @@ signal guess_made(word_id: String, reaction: String)
 @onready var _clue: Label = $Root/Panel/Margin/HBox/Right/ClueLabel
 @onready var _icon: TextureRect = $Root/Panel/Margin/HBox/Right/IconRow/Icon
 @onready var _choices: VBoxContainer = $Root/Panel/Margin/HBox/Right/Choices
-@onready var _close_btn: Button = $Root/Panel/Margin/HBox/Right/CloseBtn
+@onready var _close_btn: Button = $Root/Panel/Margin/HBox/Right/IconRow/CloseBtn
 @onready var _hint: Label = $Root/Panel/Margin/HBox/Right/HintLabel
 
 var _selected_id: String = ""
@@ -157,6 +157,12 @@ func _on_choice_pressed(index: int) -> void:
 	# Keep book open unless session ended
 	if not GameState.session_active:
 		close()
+
+
+func _unhandled_input(event: InputEvent) -> void:
+	if visible and event.is_action_pressed("ui_cancel"):
+		close()
+		get_viewport().set_input_as_handled()
 
 
 func _style_panel(panel: PanelContainer) -> void:

@@ -60,6 +60,18 @@ custom_minimum_size = Vector2(72, 72)
 expand_mode = 1
 stretch_mode = 5
 
+[node name="Spacer" type="Control" parent="Root/Panel/Margin/HBox/Right/IconRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CloseBtn" type="Button" parent="Root/Panel/Margin/HBox/Right/IconRow"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_vertical = 0
+tooltip_text = "Tutup buku"
+theme_override_font_sizes/font_size = 20
+text = "X"
+
 [node name="FormLabel" type="Label" parent="Root/Panel/Margin/HBox/Right"]
 theme_override_font_sizes/font_size = 36
 theme_override_colors/font_color = Color(1, 0.9, 0.7, 1)
@@ -82,7 +94,3 @@ text = ""
 
 [node name="Choices" type="VBoxContainer" parent="Root/Panel/Margin/HBox/Right"]
 theme_override_constants/separation = 6
-
-[node name="CloseBtn" type="Button" parent="Root/Panel/Margin/HBox/Right"]
-custom_minimum_size = Vector2(0, 48)
-text = "Tutup buku"
