@@ -121,13 +121,12 @@ func _setup_world() -> void:
 func _spawn_decor() -> void:
 	for c in _decor.get_children():
 		c.queue_free()
-	for x in [860.0, 900.0, 940.0, 980.0]:
-		var post := Sprite2D.new()
-		post.texture = PixelArt.fence_post()
-		post.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
-		post.centered = true
-		post.position = Vector2(x, GROUND_Y - 14.0)
-		_decor.add_child(post)
+	var fence := Sprite2D.new()
+	fence.texture = PixelArt.fence_post()
+	fence.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+	fence.centered = true
+	fence.position = Vector2(920.0, GROUND_Y - 15.0)
+	_decor.add_child(fence)
 	for x in [350.0, 450.0, 740.0, 820.0]:
 		var bush := Sprite2D.new()
 		bush.texture = PixelArt.bush_sprite()

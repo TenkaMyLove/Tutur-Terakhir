@@ -172,7 +172,7 @@ Seluruh konten disimpan sebagai data (JSON) terpisah dari kode sehingga bahasa, 
 #### Mode Pendatang (20 kata)
 | Kategori | Jumlah | Daftar Kata & Arti |
 | :--- | :--- | :--- |
-| **Benda & peralatan** | 7 | `pelataran` (teras), `rinjing` (penggorengan/wajan), `panai` (cobek), `cirat` (teko), `ulas tilam` (sprei), `tapih` (kain sarung wanita), `lading` (pisau) |
+| **Benda & peralatan** | 7 | `pelataran` (teras), `rinjing` (penggorengan/wajan), `panai` (cobek), `cirat` (teko), `ulas tilam` (sprei), `tapih` (sarung), `lading` (pisau) |
 | **Tindakan** | 5 | `basasimpun` (merapikan ruangan), `maharu` (mengaduk masakan), `mamirik` (mengulek bumbu), `nukar` (membeli), `mahadang` (menunggu) |
 | **Alam dan suasana** | 3 | `sabat` (rumput), `haruan` (ikan gabus), `kadap` (gelap) |
 | **Kerabat** | 2 | `kai` (kakek), `acil` (bibi/tante) |
