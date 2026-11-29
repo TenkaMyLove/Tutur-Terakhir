@@ -45,7 +45,7 @@ func _ready() -> void:
 	_bubble.visible = false
 	var penutur := GameState.is_penutur()
 	_hint.text = "Panah Kiwa/Kanan atawa A/D gasan bajalan · Spasi: lanjut patunjuk" if penutur else "Panah Kiri/Kanan atau A/D untuk berjalan · Spasi: lanjut tutorial"
-	_btn_walk.text = "Bajalan tarus <" if penutur else "Jalan terus <"
+	_btn_walk.text = "< Bajalan tarus" if penutur else "< Jalan terus"
 	_btn_walk.focus_mode = Control.FOCUS_NONE
 	_btn_walk.pressed.connect(_on_walk_pressed)
 	AudioManager.bind_hover_sfx(_btn_walk)
