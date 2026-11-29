@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://main_game"]
+[gd_scene load_steps=5 format=3 uid="uid://main_game"]
 
 [ext_resource type="Script" path="res://scenes/game/MainGame.gd" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/vocab/VocabBook.tscn" id="2"]
 [ext_resource type="PackedScene" path="res://scenes/settings/SettingsModal.tscn" id="3"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ui/icon_settings.png" id="4"]
 
 [node name="MainGame" type="Control"]
 layout_mode = 3
@@ -172,8 +173,10 @@ text = "Akhiri"
 [node name="BtnPause" type="Button" parent="HUD"]
 custom_minimum_size = Vector2(52, 44)
 layout_mode = 2
-theme_override_font_sizes/font_size = 20
-text = "⚙"
+texture_filter = 1
+icon = ExtResource("4")
+icon_alignment = 1
+tooltip_text = "Pengaturan"
 
 [node name="QuestionsHeader" type="HBoxContainer" parent="."]
 layout_mode = 1

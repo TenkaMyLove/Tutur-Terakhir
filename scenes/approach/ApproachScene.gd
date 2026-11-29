@@ -44,8 +44,8 @@ func _ready() -> void:
 	_setup_world()
 	_bubble.visible = false
 	var penutur := GameState.is_penutur()
-	_hint.text = "← → atawa A/D gasan bajalan · Spasi: lanjut patunjuk" if penutur else "← → atau A/D untuk berjalan · Spasi: lanjut tutorial"
-	_btn_walk.text = "Bajalan tarus ←" if penutur else "Jalan terus ←"
+	_hint.text = "Panah Kiwa/Kanan atawa A/D gasan bajalan · Spasi: lanjut patunjuk" if penutur else "Panah Kiri/Kanan atau A/D untuk berjalan · Spasi: lanjut tutorial"
+	_btn_walk.text = "Bajalan tarus <" if penutur else "Jalan terus <"
 	_btn_walk.focus_mode = Control.FOCUS_NONE
 	_btn_walk.pressed.connect(_on_walk_pressed)
 	AudioManager.bind_hover_sfx(_btn_walk)
@@ -212,7 +212,7 @@ func _show_vignette() -> void:
 
 
 func _update_bubble_pos() -> void:
-	# Center of mother sprite in canvas space → place bubble above head
+	# Center of mother sprite in canvas space -> place bubble above head
 	var screen_pos := _mother.get_global_transform_with_canvas().origin
 	var zoom := _camera.zoom.y
 	var half_h := 24.0 * zoom
