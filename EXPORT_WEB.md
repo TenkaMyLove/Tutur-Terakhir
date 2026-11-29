@@ -1,4 +1,4 @@
-# Web (HTML5) Export — itch.io
+# Web (HTML5) Export, itch.io
 
 ## Godot setup
 1. Install **Godot 4.5** with the **Web export template**.
@@ -9,8 +9,8 @@
 ## itch.io page
 - **Kind of project:** HTML
 - **Viewport:** 960×540 (2× of 480×270) or Fullscreen
-- **SharedArrayBuffer:** leave **off** unless you enable COOP/COEP; this preset uses `variant/thread_support=false`
-- Cover: `1280×720`; screenshots: same size
+- **SharedArrayBuffer:** leave **off** unless you enable COOP/COEP, this preset uses `variant/thread_support=false`
+- Cover: `1280×720`, screenshots: same size
 
 ## Targets
 - Build size **< 50 MB**

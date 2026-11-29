@@ -228,7 +228,7 @@ func _update_bubble_pos() -> void:
 
 
 func _surface_y_at(wx: float) -> float:
-	## Step-by-step elevation matching house_nenek.png stairs (top-left at 10, 154; deck at 254).
+	## Step-by-step elevation matching house_nenek.png stairs (top-left at 10, 154, deck at 254).
 	if wx >= 194.0:
 		return GROUND_Y
 	if wx >= 189.0:

@@ -34,7 +34,7 @@ var paused: bool = false
 ## word_id -> { status: WordStatus, attempts: int, choices: PackedStringArray }
 var vocab: Dictionary = {}
 
-var tutorial_index: int = -1 ## -1 = not in tutorial / done; 0..n = step
+var tutorial_index: int = -1 ## -1 = not in tutorial / done, 0..n = step
 var segment_index: int = 0
 var line_index: int = 0
 var in_reaction: bool = false
@@ -56,7 +56,7 @@ func start_session(p_mode: String) -> void:
 	ending_id = ""
 	paused = false
 	in_reaction = false
-	tutorial_index = -1 ## Dialog tutorial disabled; MainGame shows TutorialPopup instead.
+	tutorial_index = -1 ## Dialog tutorial disabled, MainGame shows TutorialPopup instead.
 	segment_index = 0
 	line_index = 0
 	vocab.clear()
@@ -349,7 +349,7 @@ func _current_segment() -> Dictionary:
 
 
 func advance_story() -> bool:
-	## Returns true if advanced to new content; false if waiting / ended.
+	## Returns true if advanced to new content, false if waiting / ended.
 	if in_reaction:
 		in_reaction = false
 		return true

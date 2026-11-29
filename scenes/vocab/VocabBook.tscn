@@ -75,7 +75,7 @@ text = "X"
 [node name="FormLabel" type="Label" parent="Root/Panel/Margin/HBox/Right"]
 theme_override_font_sizes/font_size = 36
 theme_override_colors/font_color = Color(1, 0.9, 0.7, 1)
-text = "—"
+text = "-"
 
 [node name="StatusLabel" type="Label" parent="Root/Panel/Margin/HBox/Right"]
 theme_override_font_sizes/font_size = 22

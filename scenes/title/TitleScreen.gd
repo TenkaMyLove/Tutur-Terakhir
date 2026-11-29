@@ -58,7 +58,7 @@ func _on_settings() -> void:
 
 
 func _on_quit() -> void:
-	# Web export: hide quit or no-op; desktop quits.
+	# Web export: hide quit or no-op, desktop quits.
 	if OS.has_feature("web"):
 		return
 	get_tree().quit()

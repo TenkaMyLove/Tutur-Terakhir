@@ -69,7 +69,7 @@ func _ready() -> void:
 		b.focus_mode = Control.FOCUS_NONE
 		AudioManager.bind_hover_sfx(b)
 	_dialog_text.meta_clicked.connect(_on_word_meta)
-	# Non-meta clicks bubble from RichTextLabel; meta clicks are accept_event()'d.
+	# Non-meta clicks bubble from RichTextLabel, meta clicks are accept_event()'d.
 	$Dialog.gui_input.connect(_on_dialog_gui_input)
 	_vocab.guess_made.connect(_on_guess_reaction)
 	_vocab.closed.connect(_on_vocab_closed)
@@ -87,7 +87,7 @@ func _ready() -> void:
 	_refresh_sky(true)
 	AudioManager.play_bgm("bgm_main")
 	AudioManager.play_ambience("amb_cricket")
-	# Tutorial already played on ApproachScene — begin porch story immediately.
+	# Tutorial already played on ApproachScene, begin porch story immediately.
 	GameState.tutorial_index = -1
 	GameState.begin_story_presentation()
 	_show_current_line()
@@ -300,7 +300,7 @@ func _on_end_pressed() -> void:
 
 func _on_guess_reaction(_word_id: String, reaction: String) -> void:
 	_reaction_queue = reaction
-	# Will show when book closes or immediately if still open—queue for after close
+	# Will show when book closes or immediately if still open, queue for after close
 	_on_words()
 
 

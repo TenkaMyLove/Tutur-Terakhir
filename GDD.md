@@ -20,7 +20,7 @@ Game memiliki **dua mode permainan**:
 2. **Mode Sulit (`Akamsi` – Anak Kampung Sini):** Terbuka setelah pemain **menamatkan Mode Normal** (minimal 15/20 kata benar). Dialog **berbeda** (bukan terjemahan 1:1), 100% Bahasa Banjar, dengan **10 kata lama + 10 kata baru**. Pemain menebak dari gestur, ikon, dan pertanyaan (jawaban petunjuk tanpa arti langsung).
 
 ### 1.2 Pilar Desain
-- **Menebak, bukan diberi tahu.** Makna selalu bisa disimpulkan dari konteks; game tidak pernah memberi terjemahan langsung.
+- **Menebak, bukan diberi tahu.** Makna selalu bisa disimpulkan dari konteks, game tidak pernah memberi terjemahan langsung.
 - **Waktu adalah energi seseorang.** Batas sesi bukan timer dingin, melainkan kelelahan Nenek yang terasa personal.
 - **Kesalahan terasa manusiawi.** Tebakan salah menyakiti kepercayaan Nenek, tetapi dikoreksi dengan lembut, bukan dihukum.
 - **Pendek dan utuh.** Satu sore, satu cerita, satu momen emosional di akhir.
@@ -29,7 +29,7 @@ Game memiliki **dua mode permainan**:
 Menjadi pendengar yang sabar dan peka, yang berhasil menyelamatkan sebuah bahasa di detik-detik terakhir. Rasa haru dan *"aha!"* saat arti sebuah kata terbuka adalah inti pengalaman.
 
 ### 1.4 Target Pemain
-Pemain casual yang menyukai game naratif pendek dan puzzle ringan; pelajar dan guru (bahan diskusi budaya dan bahasa); komunitas yang peduli pelestarian bahasa daerah. Tempo yang pelan tidak cocok untuk pemain yang mencari aksi cepat.
+Pemain casual yang menyukai game naratif pendek dan puzzle ringan, pelajar dan guru (bahan diskusi budaya dan bahasa), komunitas yang peduli pelestarian bahasa daerah. Tempo yang pelan tidak cocok untuk pemain yang mencari aksi cepat.
 
 ---
 
@@ -47,10 +47,10 @@ Mengumpulkan dan mencatat **minimal 15 dari 20 kata bahasa Banjar** yang muncul 
 
 | Hasil | Syarat | Ending |
 | :--- | :--- | :--- |
-| **Menang – Warisan Penuh** | 20/20 kata benar | Memori Nenek terbuka sepenuhnya; anak-anak desa menirukan seluruh cerita |
-| **Menang – Warisan** | 18–19 kata benar | Memori terbuka; anak-anak mengulang kata-kata yang tercatat |
-| **Menang – Warisan Tipis** | 15–17 kata benar | Memori terbuka sebagian; ada kata yang masih tertinggal |
-| **Kalah – Senyap** | < 15 kata saat energi habis | Nenek tertidur; ending reflektif tentang bahasa yang ikut hilang. Pemain bisa mengulang |
+| **Menang – Warisan Penuh** | 20/20 kata benar | Memori Nenek terbuka sepenuhnya, anak-anak desa menirukan seluruh cerita |
+| **Menang – Warisan** | 18–19 kata benar | Memori terbuka, anak-anak mengulang kata-kata yang tercatat |
+| **Menang – Warisan Tipis** | 15–17 kata benar | Memori terbuka sebagian, ada kata yang masih tertinggal |
+| **Kalah – Senyap** | < 15 kata saat energi habis | Nenek tertidur, ending reflektif tentang bahasa yang ikut hilang. Pemain bisa mengulang |
 
 ---
 
@@ -58,7 +58,7 @@ Mengumpulkan dan mencatat **minimal 15 dari 20 kata bahasa Banjar** yang muncul 
 
 **Dengarkan cerita → amati gestur dan benda di sekitar → tebak makna kata (pilihan ganda) → catat di buku → Nenek bereaksi (senang, koreksi, atau lelah) → lanjut ke kata berikutnya.**
 
-Loop mikro (per kata) berlangsung sekitar 15–25 detik; loop makro (per sesi) terdiri dari 10 segmen cerita dengan 2 kata per segmen.
+Loop mikro (per kata) berlangsung sekitar 15–25 detik, loop makro (per sesi) terdiri dari 10 segmen cerita dengan 2 kata per segmen.
 
 ---
 
@@ -69,10 +69,10 @@ Loop mikro (per kata) berlangsung sekitar 15–25 detik; loop makro (per sesi) t
 2. **Petunjuk:** sprite Nenek melakukan gestur dan ikon benda terkait disorot sebentar.
 3. **Penandaan:** kata masuk ke buku kosakata dengan status *"belum diketahui"*.
 4. **Tebakan:** pemain membuka buku, memilih kata, lalu memilih satu dari empat arti (**pilihan ganda**).
-5. **Reaksi:** Nenek merespons benar, salah, atau lelah; sumber daya diperbarui.
+5. **Reaksi:** Nenek merespons benar, salah, atau lelah, sumber daya diperbarui.
 6. **Lanjut:** segmen berikutnya berjalan, atau pemain bisa menebak kata lama yang belum selesai.
 
-Pemain boleh menebak kapan saja selama sesi; kata yang belum ditebak tetap menumpuk di buku. Hal ini memungkinkan pemain menunda sampai petunjuk di segmen berikutnya terkumpul, dengan risiko energi habis.
+Pemain boleh menebak kapan saja selama sesi, kata yang belum ditebak tetap menumpuk di buku. Hal ini memungkinkan pemain menunda sampai petunjuk di segmen berikutnya terkumpul, dengan risiko energi habis.
 
 ### 4.2 Sistem Energi Nenek
 Energi adalah batas waktu sesi. Nilai di bawah adalah **nilai awal untuk penyeimbangan (tuning)** dan akan diubah setelah playtest.
@@ -84,7 +84,7 @@ Energi adalah batas waktu sesi. Nilai di bawah adalah **nilai awal untuk penyeim
 | Tebakan benar | +3 (Nenek senang) |
 | Tebakan salah | −8 |
 | Mengajukan pertanyaan | −4 |
-| Energi ≤ 25 | Nenek mulai batuk dan melambat; pengurasan pasif naik 25% |
+| Energi ≤ 25 | Nenek mulai batuk dan melambat, pengurasan pasif naik 25% |
 | Energi = 0 | Sesi berakhir, masuk ke penilaian akhir |
 
 ### 4.3 Sistem Kepercayaan
@@ -94,13 +94,13 @@ Kepercayaan menentukan seberapa murah hati Nenek memberi petunjuk. Rentang 0–1
 | :--- | :--- | :--- |
 | **Percaya** | 60–100 | Gestur lengkap, ikon benda disorot lebih lama, jawaban pertanyaan jelas |
 | **Ragu** | 30–59 | Gestur singkat, sorotan benda hanya sekali |
-| **Waspada** | 0–29 | Nenek jarang menunjuk; jawaban pertanyaan samar dan lebih mahal energi (−6) |
+| **Waspada** | 0–29 | Nenek jarang menunjuk, jawaban pertanyaan samar dan lebih mahal energi (−6) |
 
 Tebakan benar: **+8 kepercayaan**. Tebakan salah: **−15 kepercayaan**. Pertanyaan tidak memengaruhi kepercayaan. Ini membuat pemain terdorong menebak hanya saat cukup yakin, tanpa menghukum rasa ingin tahu.
 
 ### 4.4 Sistem Menebak (Pilihan Ganda)
 - Setiap kata memiliki **4 pilihan arti**: 1 benar dan 3 pengecoh yang masuk akal secara konteks.
-- Setiap kata mendapat maksimal **2 percobaan**. Setelah dua kali salah, kata terkunci sebagai *"terlewat"* dan Nenek menyebut artinya dengan sedih; kata itu tidak dihitung.
+- Setiap kata mendapat maksimal **2 percobaan**. Setelah dua kali salah, kata terkunci sebagai *"terlewat"* dan Nenek menyebut artinya dengan sedih, kata itu tidak dihitung.
 - Pilihan jawaban diacak setiap sesi untuk mencegah hafalan posisi.
 - Kata yang benar terkunci di buku kosakata dengan ikon benda dan arti.
 
@@ -122,8 +122,8 @@ Buku berisi **20 slot kata**. Setiap slot punya status: **belum ditebak**, **ter
 | Fase | Kata | Jenis petunjuk |
 | :--- | :--- | :--- |
 | **Pengantar** | 1–5 | Benda terlihat jelas, gestur langsung, kata disebut berulang dalam satu segmen |
-| **Menengah** | 6–15 | Petunjuk gabungan: benda plus konteks cerita; perlu membandingkan dua kemunculan |
-| **Menantang** | 16–20 | Kata abstrak (perasaan, hubungan kerabat, waktu); mengandalkan nada dan gestur |
+| **Menengah** | 6–15 | Petunjuk gabungan: benda plus konteks cerita, perlu membandingkan dua kemunculan |
+| **Menantang** | 16–20 | Kata abstrak (perasaan, hubungan kerabat, waktu), mengandalkan nada dan gestur |
 
 Tutorial disisipkan dalam cerita: Nenek menyapa, memperkenalkan buku kosakata, lalu kata pertama diajarkan dengan petunjuk yang hampir jelas.
 
@@ -146,7 +146,7 @@ Satu sesi = satu sore di teras rumah Nenek, **5–8 menit**, satu cerita utama, 
 ### 5.1 Diagram Alur Sesi
 `Pembuka dan tutorial → Segmen 1–10 (narasi, petunjuk, tebakan, reaksi) → Penilaian akhir → Layar ending (menang atau kalah) → Opsi mengulang sesi.`
 
-Sesi dapat berakhir lebih awal bila energi habis di tengah cerita; Nenek menutup cerita dengan singkat.
+Sesi dapat berakhir lebih awal bila energi habis di tengah cerita, Nenek menutup cerita dengan singkat.
 
 ---
 
@@ -186,7 +186,7 @@ Seluruh konten disimpan sebagai data (JSON) terpisah dari kode sehingga bahasa, 
 ### 6.3 Aturan Penulisan Cerita
 - Setiap kata muncul **minimal dua kali** dalam konteks berbeda agar bisa disimpulkan.
 - Tidak ada kata yang hanya muncul sekali tanpa petunjuk visual.
-- Nada hangat, personal, dan tidak menggurui; kalimat pendek.
+- Nada hangat, personal, dan tidak menggurui, kalimat pendek.
 - Pengecoh harus masuk akal (misalnya benda lain di teras), bukan jawaban asal.
 
 ### 6.4 Akurasi dan Representasi Budaya
@@ -197,15 +197,15 @@ Bahasa yang digunakan adalah **bahasa Banjar** (bahasa daerah nyata) dan **dival
 ## 7. Antarmuka (UI) dan Kontrol
 
 ### 7.1 Elemen UI
-- **Bar energi Nenek:** di bagian atas; berubah warna dan berdenyut halus saat di bawah 25.
-- **Penghitung kata terkumpul:** misalnya `7/15`, di samping bar energi; berubah warna saat target tercapai.
+- **Bar energi Nenek:** di bagian atas, berubah warna dan berdenyut halus saat di bawah 25.
+- **Penghitung kata terkumpul:** misalnya `7/15`, di samping bar energi, berubah warna saat target tercapai.
 - **Buku kosakata:** tombol buku yang membuka daftar kata dan kolom tebakan pilihan ganda.
 - **Kotak dialog:** di bawah layar, menampilkan cerita dengan kata bahasa Banjar bergaris bawah.
 - **Tombol pilihan pertanyaan:** 3–4 opsi, menampilkan sisa pertanyaan (misalnya `4/6`).
 
 ### 7.2 Kontrol (Prioritas Desktop Web)
 - Klik mouse untuk memilih kata, jawaban pilihan ganda, dan pertanyaan.
-- Klik kotak dialog (atau tombol `Space` / `Enter` opsional) untuk mempercepat teks; tidak ada gerakan yang membutuhkan kecepatan.
+- Klik kotak dialog (atau tombol `Space` / `Enter` opsional) untuk mempercepat teks, tidak ada gerakan yang membutuhkan kecepatan.
 - Tombol jeda dan pengaturan (volume, ukuran teks).
 
 ### 7.3 Umpan Balik
@@ -219,7 +219,7 @@ Bahasa yang digunakan adalah **bahasa Banjar** (bahasa daerah nyata) dan **dival
 
 ### 7.4 Aksesibilitas
 - Ukuran teks dapat disesuaikan dan kontras tinggi.
-- Status tidak hanya mengandalkan warna; ada ikon atau teks pendamping.
+- Status tidak hanya mengandalkan warna, ada ikon atau teks pendamping.
 - Seluruh aksi inti tidak memerlukan refleks cepat.
 
 ---
@@ -237,11 +237,11 @@ Prioritas: **P0** = wajib untuk MVP/seleksi, **P1** = sangat disarankan, **P2** 
 
 | Aset | Contoh isi / deskripsi | Spesifikasi saran | Nama file | Prio |
 | :--- | :--- | :--- | :--- | :--- |
-| Latar teras – sore | Teras rumah panggung, tangga kayu, pohon kelapa di kejauhan; langit jingga | 480×270 px (integer-scaled), PNG | `bg_teras_sore.png` | P0 |
+| Latar teras – sore | Teras rumah panggung, tangga kayu, pohon kelapa di kejauhan, langit jingga | 480×270 px (integer-scaled), PNG | `bg_teras_sore.png` | P0 |
 | Latar teras – senja | Komposisi sama, langit ungu, lampu pelita menyala | 480×270 px, PNG | `bg_teras_senja.png` | P0 |
-| Latar teras – hampir malam | Langit gelap, bintang pertama muncul; dipakai saat energi rendah | 480×270 px, PNG | `bg_teras_malam.png` | P1 |
+| Latar teras – hampir malam | Langit gelap, bintang pertama muncul, dipakai saat energi rendah | 480×270 px, PNG | `bg_teras_malam.png` | P1 |
 | Layer depan (foreground) | Rumpun daun, pagar bambu di tepi layar | PNG transparan | `fg_daun.png` | P2 |
-| Layer langit dan awan | Awan bergerak pelan; layer terpisah agar bisa digeser | PNG transparan, tileable | `sky_clouds.png` | P2 |
+| Layer langit dan awan | Awan bergerak pelan, layer terpisah agar bisa digeser | PNG transparan, tileable | `sky_clouds.png` | P2 |
 | Ilustrasi ending menang | Halaman rumah, anak-anak desa duduk melingkar bersama Nenek | 480×270 px, PNG | `end_win.png` | P0 |
 | Ilustrasi ending kalah | Teras kosong dengan lampu pelita menyala | 480×270 px, PNG | `end_lose.png` | P0 |
 | Sprite Nenek – netral (idle) | Duduk di tikar, tangan di pangkuan, napas naik turun (2 frame) | 96×96 px, spritesheet PNG | `nenek_idle.png` | P0 |
@@ -254,7 +254,7 @@ Prioritas: **P0** = wajib untuk MVP/seleksi, **P1** = sangat disarankan, **P2** 
 | Ikon benda (20 buah) | 20 benda/konsep sesuai daftar kata Banjar | 32×32 px, PNG (normal & highlight) | `icon_*.png`, `icon_*_hl.png` | P0 |
 | UI – bar energi | Frame kayu dengan isi hijau-kuning-merah, ikon pelita di ujung | Sprite 9-slice, PNG | `ui_energy_bar.png` | P0 |
 | UI – penghitung kata | Pelat kecil bertuliskan `"7/15"` | PNG + font pixel | `ui_counter.png` | P0 |
-| UI – buku kosakata | Ikon buku tertutup; halaman terbuka dengan kolom kata, ikon benda, 4 tombol jawaban | Beberapa sprite PNG | `ui_book_closed.png`, `ui_book_open.png` | P0 |
+| UI – buku kosakata | Ikon buku tertutup, halaman terbuka dengan kolom kata, ikon benda, 4 tombol jawaban | Beberapa sprite PNG | `ui_book_closed.png`, `ui_book_open.png` | P0 |
 | UI – ikon status kata | Belum ditebak, benar (centang daun), terlewat (silang kecil) | 16×16 px, 3 ikon | `ui_status_*.png` | P0 |
 | UI – kotak dialog | Panel kertas atau kayu dengan label nama `"Nenek Wati"` di pojok | Sprite 9-slice, PNG | `ui_dialog.png` | P0 |
 | UI – tombol pertanyaan | 3–4 tombol dengan ikon kecil dan sisa kuota `"4/6"` | PNG, 3 state | `ui_btn_question.png` | P0 |
@@ -295,8 +295,8 @@ Prioritas: **P0** = wajib untuk MVP/seleksi, **P1** = sangat disarankan, **P2** 
 ## 9. Teknis
 
 - **Engine & Platform:** **Godot 4.5** (`GL Compatibility`) dengan target **Web Export (HTML5)** untuk **desktop browser** di **itch.io**.
-- **Performa:** muat di bawah 5 detik pada 4G; lancar di perangkat menengah; ukuran build di bawah 50 MB.
-- **Data:** konten kata dan cerita dalam file JSON terpisah (`data/*.json`); nilai tuning (energi, kepercayaan) di `data/config.json`.
+- **Performa:** muat di bawah 5 detik pada 4G, lancar di perangkat menengah, ukuran build di bawah 50 MB.
+- **Data:** konten kata dan cerita dalam file JSON terpisah (`data/*.json`), nilai tuning (energi, kepercayaan) di `data/config.json`.
 - **Penyimpanan:** menyimpan pengaturan volume/ukuran teks serta status **pembukaan Mode `Akamsi`** (terbuka setelah menang di Mode Normal) secara lokal (`user://save.cfg`).
 - **Catatan Web Export:** uji kompatibilitas thread/Single-Threaded Web Export atau aktifkan *SharedArrayBuffer support* di pengaturan proyek itch.io sejak awal.
 
@@ -306,7 +306,7 @@ Prioritas: **P0** = wajib untuk MVP/seleksi, **P1** = sangat disarankan, **P2** 
 
 - Sasaran tingkat menang percobaan pertama: **30–50%**.
 - Sasaran: kurang dari **10%** kata dinilai *"tidak adil"* atau tidak bisa ditebak.
-- Sasaran durasi: **5–8 menit**; sesi yang selesai kurang dari 4 menit atau lebih dari 9 menit menandakan tuning perlu diubah.
+- Sasaran durasi: **5–8 menit**, sesi yang selesai kurang dari 4 menit atau lebih dari 9 menit menandakan tuning perlu diubah.
 - Variabel utama yang disetel: pengurasan pasif, penalti salah tebak, jumlah pertanyaan, jumlah pengecoh.
 - Pertanyaan playtest: apakah momen *"aha!"* terasa, apakah tempo membosankan, apakah ending menyentuh.
 
@@ -315,7 +315,7 @@ Prioritas: **P0** = wajib untuk MVP/seleksi, **P1** = sangat disarankan, **P2** 
 ## 11. Cakupan dan Jadwal
 
 ### 11.1 MVP
-Satu sesi lengkap: satu cerita (10 segmen), 20 kata bahasa Banjar, buku kosakata (pilihan ganda), sistem energi dan kepercayaan, 6 pertanyaan, ending menang dan kalah, pixel art dan audio dasar, **Mode Normal** + **Mode `Akamsi`** (terkunci sampai Mode Normal selesai; ditargetkan aktif penuh pada rilis 29 Nov).
+Satu sesi lengkap: satu cerita (10 segmen), 20 kata bahasa Banjar, buku kosakata (pilihan ganda), sistem energi dan kepercayaan, 6 pertanyaan, ending menang dan kalah, pixel art dan audio dasar, **Mode Normal** + **Mode `Akamsi`** (terkunci sampai Mode Normal selesai, ditargetkan aktif penuh pada rilis 29 Nov).
 
 ### 11.2 Tahapan & Timeline Nyata (11–29 November 2026)
 
@@ -341,8 +341,8 @@ Satu sesi lengkap: satu cerita (10 segmen), 20 kata bahasa Banjar, buku kosakata
 | :--- | :--- | :--- |
 | Clarity | 4 | Pitch ringkas dan mudah dipahami |
 | Originality | 4 | Perpaduan puzzle bahasa, pelestarian bahasa Banjar, dan energi penutur sebagai batas waktu |
-| Player Fantasy | 3 | Rasa *"menemukan arti"* dan haru kuat; perlu variasi ritme dan momen *"aha!"* yang tegas |
-| Scalability | 4 | Berbasis data JSON; mudah dikembangkan menjadi seri *"Bahasa Nusantara"* |
+| Player Fantasy | 3 | Rasa *"menemukan arti"* dan haru kuat, perlu variasi ritme dan momen *"aha!"* yang tegas |
+| Scalability | 4 | Berbasis data JSON, mudah dikembangkan menjadi seri *"Bahasa Nusantara"* |
 
 ---
 

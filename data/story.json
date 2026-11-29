@@ -6,7 +6,7 @@
       "lines": [
         {
           "text_normal": "Sini, Nak, duduk di atas papan {w01|pelataran} depan rumah Nenek. Sore begini angin sungai selalu sejuk sampai ke depan pintu.",
-          "text_akamsi": "Ai Cu, sudah sampai. Itihi ka sungai di subalah — {w31|jukung} kayu ampun Kai masih tatambat tenang wayah {w46|kamarian} ini.",
+          "text_akamsi": "Ai Cu, sudah sampai. Itihi ka sungai di subalah, {w31|jukung} kayu ampun Kai masih tatambat tenang wayah {w46|kamarian} ini.",
           "words": ["w01"],
           "words_akamsi": ["w31", "w46"],
           "gesture": "point_down",
@@ -16,7 +16,7 @@
         },
         {
           "text_normal": "Maaf ya agak berantakan, Nenek kada sawat {w02|basasimpun} lagi.",
-          "text_akamsi": "Nini masih manyimpan {w32|pangayuh} papan panjang ngini di higa lawang; dahulu Kai mangayuh {w31|jukung} sampai ka pasar tarapung.",
+          "text_akamsi": "Nini masih manyimpan {w32|pangayuh} papan panjang ngini di higa lawang, dahulu Kai mangayuh {w31|jukung} sampai ka pasar tarapung.",
           "words": ["w02"],
           "words_akamsi": ["w32", "w31"],
           "gesture": "act",
@@ -58,7 +58,7 @@
       "lines": [
         {
           "text_normal": "Sebelum menggoreng di {w03|rinjing} tadi, Nenek menyiapkan batu {w05|panai} untuk menghaluskan cabai, kunyit, dan bawang merah.",
-          "text_akamsi": "Itihi {w35|tawing} papan rumah Nini nang di balakang ini — di paku kayunya Nini gantung {w33|tanggui} wan pigura lawas.",
+          "text_akamsi": "Itihi {w35|tawing} papan rumah Nini nang di balakang ini, di paku kayunya Nini gantung {w33|tanggui} wan pigura lawas.",
           "words": ["w03", "w05"],
           "words_akamsi": ["w35", "w33"],
           "gesture": "point_left",
@@ -120,7 +120,7 @@
         },
         {
           "text_normal": "Pagi tadi Nenek mengenakan {w09|tapih} bermotif bunga yang dililitkan di pinggang, lalu pergi ke pasar terapung untuk {w10|nukar} bahan masakan dengan uang receh.",
-          "text_akamsi": "Urang kampung bahari kada suah kulir {w40|bagawi} — matan {w45|baisukan} sudah turun bahuma, manyiang rurumputan, sampai {w39|manapas} di tepian.",
+          "text_akamsi": "Urang kampung bahari kada suah kulir {w40|bagawi}, matan {w45|baisukan} sudah turun bahuma, manyiang rurumputan, sampai {w39|manapas} di tepian.",
           "words": ["w09", "w10"],
           "words_akamsi": ["w40", "w45", "w39"],
           "gesture": "point_down",
@@ -145,8 +145,8 @@
           "highlightIcons_akamsi": ["w41"]
         },
         {
-          "text_normal": "Di tepi sungai, tetangga baru menambatkan perahu kayunya. Di dalamnya ada seekor ikan {w13|haruan} besar; Nenek segera mengambil {w12|lading} tajam dari dapur untuk membersihkan sisiknya.",
-          "text_akamsi": "Makanya jangan {w41|badadas} banaik dahan atawa tangga licin, Cu — kaina bisa {w42|tagugur} ka tanah kaya buah masak!",
+          "text_normal": "Di tepi sungai, tetangga baru menambatkan perahu kayunya. Di dalamnya ada seekor ikan {w13|haruan} besar, Nenek segera mengambil {w12|lading} tajam dari dapur untuk membersihkan sisiknya.",
+          "text_akamsi": "Makanya jangan {w41|badadas} banaik dahan atawa tangga licin, Cu, kaina bisa {w42|tagugur} ka tanah kaya buah masak!",
           "words": ["w13", "w12"],
           "words_akamsi": ["w42", "w41"],
           "gesture": "point_left",
@@ -162,7 +162,7 @@
       "lines": [
         {
           "text_normal": "Sambil memangkas {w11|sabat} liar di dekat pagar, Nenek ingat dulu ikan {w13|haruan} segar selalu langsung disiangi memakai {w12|lading} di atas talenan kayu sebelum matahari terbenam.",
-          "text_akamsi": "Talihatkah di bawah sana? Ada iwak {w43|ganal} malintas di higa {w31|jukung} — buntutnya hampir sapanjang bilah {w32|pangayuh}.",
+          "text_akamsi": "Talihatkah di bawah sana? Ada iwak {w43|ganal} malintas di higa {w31|jukung}, buntutnya hampir sapanjang bilah {w32|pangayuh}.",
           "words": ["w11", "w13", "w12"],
           "words_akamsi": ["w43", "w31", "w32"],
           "gesture": "act",
@@ -172,7 +172,7 @@
         },
         {
           "text_normal": "Nenek sering duduk di sini {w19|mahadang} perahu terakhir merapat, menatap ke ujung sungai sampai langit berubah {w14|kadap} dan lampu pelita harus dinyalakan.",
-          "text_akamsi": "Bida lawan anak iwak nang {w44|halui} sabiji jari ngitu — nang {w43|ganal} diangkat ka padu, nang {w44|halui} dilapas pulang ka banyu.",
+          "text_akamsi": "Bida lawan anak iwak nang {w44|halui} sabiji jari ngitu, nang {w43|ganal} diangkat ka padu, nang {w44|halui} dilapas pulang ka banyu.",
           "words": ["w19", "w14"],
           "words_akamsi": ["w44", "w43"],
           "gesture": "tired",
@@ -198,7 +198,7 @@
         },
         {
           "text_normal": "Di sampingnya ada {w16|acil}, adik perempuan ibu Nenek, yang selalu bikin semua anak-anak {w20|himung} tersenyum lebar karena ia sering membawakan kue manis.",
-          "text_akamsi": "Lain lagi amun {w46|kamarian} tiba — matahari turun ka subalah bukit, daun-daun {w42|tagugur} bagamat, wan palita mulai dinyalakan.",
+          "text_akamsi": "Lain lagi amun {w46|kamarian} tiba, matahari turun ka subalah bukit, daun-daun {w42|tagugur} bagamat, wan palita mulai dinyalakan.",
           "words": ["w16", "w20"],
           "words_akamsi": ["w46", "w42"],
           "gesture": "happy",
@@ -214,7 +214,7 @@
       "lines": [
         {
           "text_normal": "Semua cerita tentang {w15|kai} dan {w16|acil} itu adalah bagian dari masa {w17|bahari}, puluhan tahun silam ketika kampung ini masih ramai suara anak mengaji.",
-          "text_akamsi": "Dahulu saban {w46|kamarian}, {w47|kakanakan} kampung bahambur datang ka palataran — nang halus-halus katuju mandangar kisah lawan {w48|bubuhan} Nini.",
+          "text_akamsi": "Dahulu saban {w46|kamarian}, {w47|kakanakan} kampung bahambur datang ka palataran, nang halus-halus katuju mandangar kisah lawan {w48|bubuhan} Nini.",
           "words": ["w15", "w16", "w17"],
           "words_akamsi": ["w47", "w46", "w48"],
           "gesture": "idle",
@@ -224,7 +224,7 @@
         },
         {
           "text_normal": "Sekarang rumah ini sunyi, menyisakan rasa {w18|karindangan} yang dalam di dada Nenek setiap kali memandang jalan setapak yang kosong.",
-          "text_akamsi": "Samunyaan {w48|bubuhan} urang kampung — matan urang tuha sampai {w47|kakanakan} — bakumpul baduduk di atas tikar sabalum malam.",
+          "text_akamsi": "Samunyaan {w48|bubuhan} urang kampung, matan urang tuha sampai {w47|kakanakan}, bakumpul baduduk di atas tikar sabalum malam.",
           "words": ["w18"],
           "words_akamsi": ["w48", "w47"],
           "gesture": "tired",
@@ -250,7 +250,7 @@
         },
         {
           "text_normal": "Catatanmu tentang kata-kata masa {w17|bahari} mengobati {w18|karindangan} di hati ini. Nenek {w20|himung} sekali karena bahasa kita tidak ikut hilang bersama senja.",
-          "text_akamsi": "Tagal wayahini ikam datang mancatat samunyaan — hilang sudah rasa {w50|marista}, Nini {w49|takurihing} himung melihat {w47|kakanakan} siap mewarisi kisah kita.",
+          "text_akamsi": "Tagal wayahini ikam datang mancatat samunyaan, hilang sudah rasa {w50|marista}, Nini {w49|takurihing} himung melihat {w47|kakanakan} siap mewarisi kisah kita.",
           "words": ["w17", "w18", "w20"],
           "words_akamsi": ["w49", "w50", "w47"],
           "gesture": "happy",

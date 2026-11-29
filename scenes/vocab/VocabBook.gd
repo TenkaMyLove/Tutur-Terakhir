@@ -106,7 +106,7 @@ func _select_word(word_id: String) -> void:
 	var max_a: int = int(GameData.config.get("game", {}).get("maxAttemptsPerWord", 2))
 	var penutur := GameState.is_penutur()
 	if st == GameState.WordStatus.BELUM:
-		_hint.text = ("Cubaan %d/%d — pilih arti nang paling cucuk." if penutur else "Percobaan %d/%d — pilih arti yang paling cocok.") % [attempts + 1, max_a]
+		_hint.text = ("Cubaan %d/%d, pilih arti nang paling cucuk." if penutur else "Percobaan %d/%d, pilih arti yang paling cocok.") % [attempts + 1, max_a]
 		var choices := GameState.get_choices(word_id)
 		for i in _choice_buttons.size():
 			var btn := _choice_buttons[i]
@@ -136,7 +136,7 @@ func _hide_choices() -> void:
 
 func _clear_detail() -> void:
 	_selected_id = ""
-	_form.text = "—"
+	_form.text = "-"
 	_status.text = ""
 	_clue.text = ""
 	_hint.text = ""
